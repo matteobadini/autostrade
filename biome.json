@@ -1,0 +1,57 @@
+{
+	"$schema": "node_modules/@biomejs/biome/configuration_schema.json",
+	"files": {
+		"includes": [
+			"**",
+			"!.scratch",
+			"!.agents",
+			"!.claude",
+			"!docs",
+			"!**/*.generated.ts",
+			"!worker-configuration.d.ts",
+			"!.wrangler",
+			"!dist"
+		]
+	},
+	"linter": {
+		"enabled": true,
+		"rules": {
+			"preset": "recommended"
+		}
+	},
+	"overrides": [
+		{
+			"includes": ["src/core/**"],
+			"linter": {
+				"rules": {
+					"style": {
+						"noRestrictedImports": {
+							"level": "error",
+							"options": {
+								"patterns": [
+									{
+										"group": [
+											"@modelcontextprotocol/**",
+											"**/mcp/**",
+											"**/ui/**",
+											"**/guscio*",
+											"**/index.js",
+											"cloudflare:*",
+											"node:*"
+										],
+										"message": "core/ resta puro: nessun SDK MCP, nessun guscio, nessuna API di piattaforma (ADR-0002). Non è rumore di lint: è l'architettura."
+									}
+								]
+							}
+						}
+					}
+				}
+			}
+		}
+	],
+	"vcs": {
+		"enabled": true,
+		"clientKind": "git",
+		"useIgnoreFile": true
+	}
+}

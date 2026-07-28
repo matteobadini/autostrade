@@ -4,7 +4,7 @@ dist/
 dev.log
 .DS_Store
 
-# ATTENZIONE (ticket 21 §4): quando nascerà il prodotto alla radice, la riga per i
-# file generati della card va scritta ANCORATA — `/src/**/*.generated.ts`.
-# La forma nuda `*.generated.ts` farebbe saltare a `git add` anche i
-# `card.generated.ts` del record congelato in .scratch/.
+# ANCORATA di proposito (ticket 21 §4): la forma nuda `*.generated.ts` farebbe
+# saltare a `git add` anche i `card.generated.ts` del record congelato in .scratch/.
+/src/**/*.generated.ts
+/worker-configuration.d.ts

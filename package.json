@@ -1,0 +1,31 @@
+{
+	"name": "chiusure-a14",
+	"private": true,
+	"type": "module",
+	"packageManager": "pnpm@11.3.0",
+	"scripts": {
+		"build:ui": "node scripts/build-ui.mjs",
+		"types": "wrangler types",
+		"typecheck": "wrangler types && tsc --noEmit && tsc --noEmit -p tsconfig.ui.json",
+		"lint": "biome check .",
+		"test": "vitest run",
+		"check": "pnpm build:ui && pnpm typecheck && pnpm lint && pnpm test",
+		"dev": "pnpm build:ui && wrangler dev",
+		"deploy": "pnpm check && wrangler deploy",
+		"conformance": "conformance server --url http://localhost:8788/mcp"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.5.5",
+		"@modelcontextprotocol/conformance": "^0.1.16",
+		"@types/node": "^24.10.1",
+		"esbuild": "^0.28.1",
+		"typescript": "^7.0.2",
+		"vitest": "^4.1.10",
+		"wrangler": "^4.114.0"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/ext-apps": "^1.7.5",
+		"@modelcontextprotocol/sdk": "^1.30.0",
+		"zod": "^4.4.3"
+	}
+}

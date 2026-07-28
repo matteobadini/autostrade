@@ -1,0 +1,15 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	// Il nome è già registrato come connettore in Claude e l'hostname è
+	// immutabile dopo la registrazione: NON rinominare mai né il Worker né il
+	// sottodominio dell'account (ADR-0007: la rotazione del nome è il piano di
+	// recupero, e si spende solo a un Error 1027 osservato).
+	"name": "a14-urksdlcnv3z5",
+	"main": "src/index.ts",
+	"compatibility_date": "2026-07-01",
+	"workers_dev": true,
+	// Obbligatorio e verificato efficace: le preview per alias hanno entropia
+	// quasi nulla e riaprirebbero la superficie pubblica (ADR-0007).
+	"preview_urls": false,
+	"observability": { "enabled": true }
+}

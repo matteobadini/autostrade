@@ -1,0 +1,9 @@
+# Config di pnpm, NON la dichiarazione di un monorepo (il deployable è uno solo,
+# ADR-0002). `allowBuilds` è obbligatorio: pnpm blocca i postinstall, e senza il
+# binario di workerd `wrangler dev` e i test di integrazione non partono.
+# `onlyBuiltDependencies` in package.json è ignorato.
+allowBuilds:
+  esbuild: true
+  workerd: true
+minimumReleaseAgeExclude:
+  - '@modelcontextprotocol/sdk@1.30.0'

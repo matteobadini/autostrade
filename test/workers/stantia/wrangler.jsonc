@@ -1,0 +1,9 @@
+{
+	// Worker usa-e-getta per test di protocollo e collaudo (giro 1): nome nato
+	// per essere bruciato, MAI il nome del connettore vero.
+	"name": "a14-collaudo-stantia-k3v9",
+	"main": "index.ts",
+	"compatibility_date": "2026-07-01",
+	"workers_dev": true,
+	"preview_urls": false
+}
