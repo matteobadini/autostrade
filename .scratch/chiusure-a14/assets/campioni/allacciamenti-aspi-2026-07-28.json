@@ -1,0 +1,1017 @@
+{
+ "_fonte": "idem",
+ "_data_estrazione": "2026-07-28",
+ "_n": 71,
+ "allacciamenti": [
+  {
+   "c_unv_pnt": 36,
+   "nome": "BOLOGNA CASAL.",
+   "innesti": [
+    {
+     "c_ram": "R14",
+     "km": 0.8
+    },
+    {
+     "c_ram": "T06",
+     "km": 0.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 71,
+   "nome": "AL.COMPL.BO/A13",
+   "innesti": [
+    {
+     "c_ram": "R13",
+     "km": 0.0
+    },
+    {
+     "c_ram": "T06",
+     "km": 14.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 104,
+   "nome": "A4 - MILANO EST",
+   "innesti": [
+    {
+     "c_ram": "A04",
+     "km": 138.1
+    },
+    {
+     "c_ram": "R03",
+     "km": 13.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 148,
+   "nome": "FIORENZA",
+   "innesti": [
+    {
+     "c_ram": "A04",
+     "km": 125.5
+    },
+    {
+     "c_ram": "A08",
+     "km": 0.0
+    },
+    {
+     "c_ram": "SC1",
+     "km": 0.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 167,
+   "nome": "ALL.A1/RAC.RM N",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 531.0
+    },
+    {
+     "c_ram": "D18",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 169,
+   "nome": "ALL.A1/RAC.RM S",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 576.3
+    },
+    {
+     "c_ram": "D19",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 187,
+   "nome": "MONZA",
+   "innesti": [
+    {
+     "c_ram": "A04",
+     "km": 138.9
+    },
+    {
+     "c_ram": "R03",
+     "km": 14.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 208,
+   "nome": "ALL. A8 / A9",
+   "innesti": [
+    {
+     "c_ram": "A08",
+     "km": 10.7
+    },
+    {
+     "c_ram": "A09",
+     "km": 10.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 213,
+   "nome": "A8/DIR. GATTICO",
+   "innesti": [
+    {
+     "c_ram": "A08",
+     "km": 30.9
+    },
+    {
+     "c_ram": "D08",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 287,
+   "nome": "UDINE NORD",
+   "innesti": [
+    {
+     "c_ram": "A23",
+     "km": 26.0
+    },
+    {
+     "c_ram": "R34",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 292,
+   "nome": "ALL. A1/A14 N.",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 188.8
+    },
+    {
+     "c_ram": "A14",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 295,
+   "nome": "ALL.A14/RAC.CAS",
+   "innesti": [
+    {
+     "c_ram": "A14",
+     "km": 9.0
+    },
+    {
+     "c_ram": "R14",
+     "km": 5.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 296,
+   "nome": "ALL.A14/A13",
+   "innesti": [
+    {
+     "c_ram": "A13",
+     "km": 0.0
+    },
+    {
+     "c_ram": "A14",
+     "km": 14.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 297,
+   "nome": "BOLOGNA S.LAZZ.",
+   "innesti": [
+    {
+     "c_ram": "A14",
+     "km": 22.2
+    },
+    {
+     "c_ram": "T06",
+     "km": 22.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 300,
+   "nome": "AL. A14/DIR. RA",
+   "innesti": [
+    {
+     "c_ram": "A14",
+     "km": 56.7
+    },
+    {
+     "c_ram": "D14",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 303,
+   "nome": "ALL.A1/RAC.CAS.",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 195.3
+    },
+    {
+     "c_ram": "R14",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 345,
+   "nome": "BOLOGNA ARCOV.",
+   "innesti": [
+    {
+     "c_ram": "A13",
+     "km": 0.6
+    },
+    {
+     "c_ram": "R13",
+     "km": 0.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 382,
+   "nome": "FIRENZE NORD",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 279.9
+    },
+    {
+     "c_ram": "R11",
+     "km": 6.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 405,
+   "nome": "ALL. A1/A11",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 280.4
+    },
+    {
+     "c_ram": "A11",
+     "km": 5.15
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 465,
+   "nome": "ALL.A7/A10",
+   "innesti": [
+    {
+     "c_ram": "A07",
+     "km": 131.7
+    },
+    {
+     "c_ram": "A10",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 472,
+   "nome": "ALL. A10/A26",
+   "innesti": [
+    {
+     "c_ram": "A10",
+     "km": 12.6
+    },
+    {
+     "c_ram": "A26",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 479,
+   "nome": "ALL. A7/A12",
+   "innesti": [
+    {
+     "c_ram": "A07",
+     "km": 128.7
+    },
+    {
+     "c_ram": "A12",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 505,
+   "nome": "ALL. A26/A26-7",
+   "innesti": [
+    {
+     "c_ram": "A26",
+     "km": 45.3
+    },
+    {
+     "c_ram": "D26",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 605,
+   "nome": "ALL. A16/A14",
+   "innesti": [
+    {
+     "c_ram": "A14",
+     "km": 602.7
+    },
+    {
+     "c_ram": "A16",
+     "km": 172.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 609,
+   "nome": "BARI NORD",
+   "innesti": [
+    {
+     "c_ram": "A14",
+     "km": 672.2
+    },
+    {
+     "c_ram": "D94",
+     "km": 672.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 707,
+   "nome": "ALL. A1/A30",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 738.5
+    },
+    {
+     "c_ram": "A30",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 710,
+   "nome": "ALL. A16/A30",
+   "innesti": [
+    {
+     "c_ram": "A16",
+     "km": 15.9
+    },
+    {
+     "c_ram": "A30",
+     "km": 19.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 722,
+   "nome": "ALL. A01/A16",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 753.1
+    },
+    {
+     "c_ram": "A16",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 781,
+   "nome": "CAPODIC./CASOR.",
+   "innesti": [
+    {
+     "c_ram": "D02",
+     "km": 1.0
+    },
+    {
+     "c_ram": "R07",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 995,
+   "nome": "ALL. A26/A26-4",
+   "innesti": [
+    {
+     "c_ram": "A26",
+     "km": 103.4
+    },
+    {
+     "c_ram": "D36",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1021,
+   "nome": "BOLOGNA B.PANIG",
+   "innesti": [
+    {
+     "c_ram": "A14",
+     "km": 4.8
+    },
+    {
+     "c_ram": "R01",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1024,
+   "nome": "SV.3 RAMO VERDE",
+   "innesti": [
+    {
+     "c_ram": "R01",
+     "km": 3.3
+    },
+    {
+     "c_ram": "T06",
+     "km": 4.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1114,
+   "nome": "FERRARA SUD",
+   "innesti": [
+    {
+     "c_ram": "A13",
+     "km": 33.7
+    },
+    {
+     "c_ram": "D23",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1124,
+   "nome": "ALLAC. A1/CE S",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 739.6
+    },
+    {
+     "c_ram": "R08",
+     "km": 739.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1126,
+   "nome": "ALL. A11/FI N",
+   "innesti": [
+    {
+     "c_ram": "A11",
+     "km": 3.8
+    },
+    {
+     "c_ram": "R11",
+     "km": 3.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1802,
+   "nome": "A01 S./RAMO A",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 754.8
+    },
+    {
+     "c_ram": "F01",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1803,
+   "nome": "RAMO D/CAPODIC.",
+   "innesti": [
+    {
+     "c_ram": "D02",
+     "km": 2.4
+    },
+    {
+     "c_ram": "F04",
+     "km": 2.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2027,
+   "nome": "A8 D - ARONA",
+   "innesti": [
+    {
+     "c_ram": "A26",
+     "km": 161.6
+    },
+    {
+     "c_ram": "D08",
+     "km": 23.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2034,
+   "nome": "A1-RACC.TG.EST",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 0.0
+    },
+    {
+     "c_ram": "R06",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2035,
+   "nome": "A1-P. CORVETTO",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 1.2
+    },
+    {
+     "c_ram": "R05",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2116,
+   "nome": "N. A10/A6 KM 44",
+   "innesti": [
+    {
+     "c_ram": "A10",
+     "km": 44.0
+    },
+    {
+     "c_ram": "R24",
+     "km": 44.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2126,
+   "nome": "V.LE CERTOSA-A4",
+   "innesti": [
+    {
+     "c_ram": "R20",
+     "km": 0.0
+    },
+    {
+     "c_ram": "SC1",
+     "km": 0.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2127,
+   "nome": "A4-V.LE CERTOSA",
+   "innesti": [
+    {
+     "c_ram": "A04",
+     "km": 126.1
+    },
+    {
+     "c_ram": "R20",
+     "km": 0.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2137,
+   "nome": "ALL.POASCO-SS9",
+   "innesti": [
+    {
+     "c_ram": "R05",
+     "km": 1.0
+    },
+    {
+     "c_ram": "R28",
+     "km": 1.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2138,
+   "nome": "ALL. P.CORVETTO",
+   "innesti": [
+    {
+     "c_ram": "R05",
+     "km": 1.6
+    },
+    {
+     "c_ram": "R28",
+     "km": 1.95
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2445,
+   "nome": "FI SCANDICCI",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 286.9
+    },
+    {
+     "c_ram": "R42",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2459,
+   "nome": "SASSO MARCONI",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 209.8
+    },
+    {
+     "c_ram": "R43",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2498,
+   "nome": "N. A1/A21 KM 55",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 55.8
+    },
+    {
+     "c_ram": "R49",
+     "km": 55.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2499,
+   "nome": "N. A1/A21 KM 58",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 58.3
+    },
+    {
+     "c_ram": "R49",
+     "km": 58.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2732,
+   "nome": "INN. COMPL FI N",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 279.34
+    },
+    {
+     "c_ram": "R65",
+     "km": 279.34
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2733,
+   "nome": "BIVIO FI N/A11",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 280.28
+    },
+    {
+     "c_ram": "R65",
+     "km": 280.28
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2749,
+   "nome": "RAMO A/CAPODIC.",
+   "innesti": [
+    {
+     "c_ram": "D02",
+     "km": 0.7
+    },
+    {
+     "c_ram": "F01",
+     "km": 0.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2750,
+   "nome": "CAPODI./RAMO B",
+   "innesti": [
+    {
+     "c_ram": "D02",
+     "km": 0.8
+    },
+    {
+     "c_ram": "F02",
+     "km": 0.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2751,
+   "nome": "CAPODIC./RAMO C",
+   "innesti": [
+    {
+     "c_ram": "D02",
+     "km": 1.3
+    },
+    {
+     "c_ram": "F03",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2752,
+   "nome": "RAMO C/ALL. A01",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 755.9
+    },
+    {
+     "c_ram": "F03",
+     "km": 0.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2753,
+   "nome": "RAMO B/ALL.A01",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 754.9
+    },
+    {
+     "c_ram": "F02",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2754,
+   "nome": "ALL. A01/RAMO D",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 756.15
+    },
+    {
+     "c_ram": "F04",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2838,
+   "nome": "ROT.PALAGIANELL",
+   "innesti": [
+    {
+     "c_ram": "A14",
+     "km": 736.737
+    },
+    {
+     "c_ram": "R74",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2955,
+   "nome": "SV BARANZATE",
+   "innesti": [
+    {
+     "c_ram": "A52",
+     "km": 21.15
+    },
+    {
+     "c_ram": "R52",
+     "km": 0.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3041,
+   "nome": "RAMO E/RAMO D",
+   "innesti": [
+    {
+     "c_ram": "F04",
+     "km": 1.0
+    },
+    {
+     "c_ram": "F06",
+     "km": 1.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3042,
+   "nome": "ALL.RAMO E/G",
+   "innesti": [
+    {
+     "c_ram": "F06",
+     "km": 0.6
+    },
+    {
+     "c_ram": "F08",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3043,
+   "nome": "ALL.RAMO C/G",
+   "innesti": [
+    {
+     "c_ram": "F03",
+     "km": 0.5
+    },
+    {
+     "c_ram": "F08",
+     "km": 0.2
+    },
+    {
+     "c_ram": "R07",
+     "km": 0.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3044,
+   "nome": "ALL.R07/RAMO E",
+   "innesti": [
+    {
+     "c_ram": "F06",
+     "km": 0.4
+    },
+    {
+     "c_ram": "R07",
+     "km": 0.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4278,
+   "nome": "ALL.A52/R52",
+   "innesti": [
+    {
+     "c_ram": "A52",
+     "km": 20.3
+    },
+    {
+     "c_ram": "R52",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4280,
+   "nome": "ALL.R52/A52",
+   "innesti": [
+    {
+     "c_ram": "A52",
+     "km": 21.95
+    },
+    {
+     "c_ram": "R52",
+     "km": 1.65
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4282,
+   "nome": "FIERA MILANO",
+   "innesti": [
+    {
+     "c_ram": "A08",
+     "km": 2.2
+    },
+    {
+     "c_ram": "A52",
+     "km": 21.85
+    },
+    {
+     "c_ram": "R52",
+     "km": 0.85
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70132,
+   "nome": "ALL.A1/VDV NORD",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 220.4
+    },
+    {
+     "c_ram": "VAR",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70133,
+   "nome": "ALL.A1/VDV SUD",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 255.45
+    },
+    {
+     "c_ram": "R79",
+     "km": 255.45
+    },
+    {
+     "c_ram": "VAR",
+     "km": 32.966
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70134,
+   "nome": "BIVIO A1/A1 INT",
+   "innesti": [
+    {
+     "c_ram": "A01",
+     "km": 262.2
+    },
+    {
+     "c_ram": "R79",
+     "km": 262.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70204,
+   "nome": "ALL.A13/PD SUD",
+   "innesti": [
+    {
+     "c_ram": "A13",
+     "km": 100.0
+    },
+    {
+     "c_ram": "D13",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70773,
+   "nome": "ALL.A27/A28",
+   "innesti": [
+    {
+     "c_ram": "A27",
+     "km": 41.215
+    },
+    {
+     "c_ram": "R64",
+     "km": 0.0
+    }
+   ]
+  }
+ ]
+}

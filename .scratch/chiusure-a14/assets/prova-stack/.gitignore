@@ -1,0 +1,6 @@
+node_modules/
+dist/
+*.generated.ts
+dev.log
+.wrangler/
+worker-configuration.d.ts

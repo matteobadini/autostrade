@@ -1,0 +1,14 @@
+HTTP/2 200 
+date: Tue, 28 Jul 2026 12:20:25 GMT
+content-type: application/json
+x-amz-id-2: 8E7tdqIAGtaDrr9YmljWXkxS2Z+xNYfCuSejXXel9krd+J6+7zKim6bhYEtPF8QyEQppQY7tHZw=
+x-amz-request-id: 0D2RBWZMMF0K2TGF
+x-amz-meta-title: previsioni
+last-modified: Tue, 28 Jul 2026 12:19:36 GMT
+set-cookie: __cf_bm=DWF1v4XrX_ik6aDBSm5NSCBwCibpkC3vK7TASUr12ys-1785241225.0751147-1.0.1.1-nVMZtmam.dfEQ0.0rQrOFxdZoMGIRd3qKj7OTLjKj9bqgJoDjMWAbuWTH7a25xi118OrCOsl30I3z1YOV89i7skCa.1J0E1sPnAkZYSr50MG3_8dAVB6ri3o2_gRnq4E; HttpOnly; SameSite=None; Secure; Path=/; Domain=autostrade.it; Expires=Tue, 28 Jul 2026 12:50:25 GMT
+server: cloudflare
+cf-cache-status: DYNAMIC
+etag: W/"5f62eb7bead086205f115e3de662becf"
+content-encoding: gzip
+cf-ray: a223d678bd1dfb99-AMS
+

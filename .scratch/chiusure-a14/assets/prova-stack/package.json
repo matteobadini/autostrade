@@ -1,0 +1,26 @@
+{
+	"name": "prova-stack",
+	"private": true,
+	"type": "module",
+	"packageManager": "pnpm@11.3.0",
+	"scripts": {
+		"build:ui": "node scripts/build-ui.mjs",
+		"typecheck": "tsc --noEmit && tsc --noEmit -p tsconfig.ui.json",
+		"lint": "biome check .",
+		"test": "vitest run",
+		"check": "pnpm build:ui && pnpm typecheck && pnpm lint && pnpm test"
+	},
+	"devDependencies": {
+		"@biomejs/biome": "^2.5.5",
+		"@cloudflare/vitest-pool-workers": "^0.18.8",
+		"esbuild": "^0.28.1",
+		"typescript": "^7.0.2",
+		"vitest": "^4.1.10",
+		"wrangler": "^4.114.0"
+	},
+	"dependencies": {
+		"@modelcontextprotocol/ext-apps": "^1.7.5",
+		"@modelcontextprotocol/sdk": "^1.30.0",
+		"zod": "^4.4.3"
+	}
+}

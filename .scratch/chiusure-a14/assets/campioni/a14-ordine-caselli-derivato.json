@@ -1,0 +1,401 @@
+[
+ {
+  "c_unv_pnt": 292,
+  "t_des": "Allacciamento A1/A14",
+  "km_min": 0.0,
+  "km_max": 2.8,
+  "km_stimato": 1.4
+ },
+ {
+  "c_unv_pnt": 1021,
+  "t_des": "Bologna Borgo Panigale",
+  "km_min": 1.4,
+  "km_max": 4.3,
+  "km_stimato": 2.8
+ },
+ {
+  "c_unv_pnt": 2467,
+  "t_des": "Bologna Fiera",
+  "km_min": 15.8,
+  "km_max": 20.0,
+  "km_stimato": 17.2
+ },
+ {
+  "c_unv_pnt": 297,
+  "t_des": "Bologna San Lazzaro",
+  "km_min": 18.0,
+  "km_max": 25.8,
+  "km_stimato": 20.6
+ },
+ {
+  "c_unv_pnt": 1076,
+  "t_des": "Castel San Pietro",
+  "km_min": 23.0,
+  "km_max": 50.0,
+  "km_stimato": 34.0
+ },
+ {
+  "c_unv_pnt": 299,
+  "t_des": "Imola",
+  "km_min": 50.15,
+  "km_max": 50.15,
+  "km_stimato": 50.1
+ },
+ {
+  "c_unv_pnt": 300,
+  "t_des": "Allacciamento D14/A14",
+  "km_min": 52.0,
+  "km_max": 63.0,
+  "km_stimato": 55.6
+ },
+ {
+  "c_unv_pnt": 302,
+  "t_des": "Faenza",
+  "km_min": 72.5,
+  "km_max": 72.5,
+  "km_stimato": 72.5
+ },
+ {
+  "c_unv_pnt": 309,
+  "t_des": "Forli`",
+  "km_min": 65.0,
+  "km_max": 87.1,
+  "km_stimato": 74.0
+ },
+ {
+  "c_unv_pnt": 59,
+  "t_des": "Cesena Nord",
+  "km_min": 90.6,
+  "km_max": 97.5,
+  "km_stimato": 94.0
+ },
+ {
+  "c_unv_pnt": 311,
+  "t_des": "Cesena",
+  "km_min": 96.5,
+  "km_max": 107.9,
+  "km_stimato": 103.0
+ },
+ {
+  "c_unv_pnt": 2821,
+  "t_des": "Valle Rubicone",
+  "km_min": 110.069,
+  "km_max": 110.069,
+  "km_stimato": 110.1
+ },
+ {
+  "c_unv_pnt": 313,
+  "t_des": "Rimini Nord",
+  "km_min": 120.1,
+  "km_max": 120.1,
+  "km_stimato": 120.1
+ },
+ {
+  "c_unv_pnt": 314,
+  "t_des": "Rimini Sud",
+  "km_min": 123.2,
+  "km_max": 130.0,
+  "km_stimato": 126.6
+ },
+ {
+  "c_unv_pnt": 317,
+  "t_des": "Riccione",
+  "km_min": 134.5,
+  "km_max": 139.9,
+  "km_stimato": 136.6
+ },
+ {
+  "c_unv_pnt": 318,
+  "t_des": "Cattolica",
+  "km_min": 136.4,
+  "km_max": 143.7,
+  "km_stimato": 140.1
+ },
+ {
+  "c_unv_pnt": 622,
+  "t_des": "C.C. A14 Tronco 3-Tronco 7",
+  "km_min": 144.2,
+  "km_max": 155.85,
+  "km_stimato": 147.4
+ },
+ {
+  "c_unv_pnt": 623,
+  "t_des": "Pesaro-Urbino",
+  "km_min": 144.9,
+  "km_max": 165.3,
+  "km_stimato": 153.1
+ },
+ {
+  "c_unv_pnt": 625,
+  "t_des": "Fano",
+  "km_min": 160.4,
+  "km_max": 184.0,
+  "km_stimato": 176.0
+ },
+ {
+  "c_unv_pnt": 626,
+  "t_des": "Marotta-Mondolfo",
+  "km_min": 181.3,
+  "km_max": 181.3,
+  "km_stimato": 181.3
+ },
+ {
+  "c_unv_pnt": 2730,
+  "t_des": "Senigallia",
+  "km_min": 187.0,
+  "km_max": 187.2,
+  "km_stimato": 187.1
+ },
+ {
+  "c_unv_pnt": 2830,
+  "t_des": "Montemarciano",
+  "km_min": 209.553,
+  "km_max": 209.553,
+  "km_stimato": 209.6
+ },
+ {
+  "c_unv_pnt": 629,
+  "t_des": "Ancona Nord",
+  "km_min": 210.5,
+  "km_max": 210.5,
+  "km_stimato": 210.5
+ },
+ {
+  "c_unv_pnt": 630,
+  "t_des": "Ancona Sud",
+  "km_min": 232.9,
+  "km_max": 241.0,
+  "km_stimato": 236.9
+ },
+ {
+  "c_unv_pnt": 632,
+  "t_des": "Loreto-Porto Recanati",
+  "km_min": 238.0,
+  "km_max": 259.4,
+  "km_stimato": 247.7
+ },
+ {
+  "c_unv_pnt": 633,
+  "t_des": "Civitanova Marche-Macerata",
+  "km_min": 254.6,
+  "km_max": 270.2,
+  "km_stimato": 261.6
+ },
+ {
+  "c_unv_pnt": 2736,
+  "t_des": "Porto S. Elpidio",
+  "km_min": 276.4,
+  "km_max": 277.0,
+  "km_stimato": 276.7
+ },
+ {
+  "c_unv_pnt": 543,
+  "t_des": "Fermo",
+  "km_min": 270.9,
+  "km_max": 283.4,
+  "km_stimato": 280.9
+ },
+ {
+  "c_unv_pnt": 638,
+  "t_des": "Pedaso",
+  "km_min": 279.122,
+  "km_max": 291.9,
+  "km_stimato": 284.7
+ },
+ {
+  "c_unv_pnt": 2115,
+  "t_des": "Grottammare",
+  "km_min": 293.9,
+  "km_max": 311.2,
+  "km_stimato": 304.7
+ },
+ {
+  "c_unv_pnt": 640,
+  "t_des": "San Benedetto del Tronto",
+  "km_min": 305.488,
+  "km_max": 319.2,
+  "km_stimato": 311.4
+ },
+ {
+  "c_unv_pnt": 642,
+  "t_des": "Teramo-Giulianova-Mosciano S.Angelo",
+  "km_min": 321.5,
+  "km_max": 342.342,
+  "km_stimato": 336.0
+ },
+ {
+  "c_unv_pnt": 644,
+  "t_des": "Roseto degli Abruzzi",
+  "km_min": 342.342,
+  "km_max": 351.627,
+  "km_stimato": 348.4
+ },
+ {
+  "c_unv_pnt": 645,
+  "t_des": "Atri Pineto",
+  "km_min": 344.026,
+  "km_max": 362.3,
+  "km_stimato": 350.8
+ },
+ {
+  "c_unv_pnt": 650,
+  "t_des": "Pescara Nord-Città Sant'Angelo",
+  "km_min": 354.113,
+  "km_max": 374.5,
+  "km_stimato": 367.6
+ },
+ {
+  "c_unv_pnt": 647,
+  "t_des": "allacciamento A14",
+  "km_min": 363.9,
+  "km_max": 380.07,
+  "km_stimato": 374.3
+ },
+ {
+  "c_unv_pnt": 648,
+  "t_des": "Pescara Ovest-Chieti",
+  "km_min": 381.1,
+  "km_max": 387.5,
+  "km_stimato": 384.3
+ },
+ {
+  "c_unv_pnt": 611,
+  "t_des": "Pescara Sud-Francavilla",
+  "km_min": 381.6,
+  "km_max": 391.6,
+  "km_stimato": 386.7
+ },
+ {
+  "c_unv_pnt": 613,
+  "t_des": "Ortona",
+  "km_min": 406.5,
+  "km_max": 408.257,
+  "km_stimato": 407.4
+ },
+ {
+  "c_unv_pnt": 614,
+  "t_des": "Lanciano",
+  "km_min": 409.35,
+  "km_max": 415.56,
+  "km_stimato": 412.9
+ },
+ {
+  "c_unv_pnt": 615,
+  "t_des": "Val di Sangro",
+  "km_min": 417.17,
+  "km_max": 432.6,
+  "km_stimato": 423.9
+ },
+ {
+  "c_unv_pnt": 649,
+  "t_des": "Vasto Nord",
+  "km_min": 422.6,
+  "km_max": 444.7,
+  "km_stimato": 431.1
+ },
+ {
+  "c_unv_pnt": 617,
+  "t_des": "Vasto Sud",
+  "km_min": 446.5,
+  "km_max": 473.132,
+  "km_stimato": 456.9
+ },
+ {
+  "c_unv_pnt": 620,
+  "t_des": "Termoli",
+  "km_min": 456.972,
+  "km_max": 499.9,
+  "km_stimato": 481.4
+ },
+ {
+  "c_unv_pnt": 1082,
+  "t_des": "C.C. A14 Tronco 7-Tronco 8",
+  "km_min": 479.6,
+  "km_max": 502.0,
+  "km_stimato": 496.9
+ },
+ {
+  "c_unv_pnt": 1083,
+  "t_des": "Poggio Imperiale",
+  "km_min": 513.4,
+  "km_max": 513.4,
+  "km_stimato": 513.4
+ },
+ {
+  "c_unv_pnt": 674,
+  "t_des": "San Severo",
+  "km_min": 514.0,
+  "km_max": 514.0,
+  "km_stimato": 514.0
+ },
+ {
+  "c_unv_pnt": 70202,
+  "t_des": "Foggia Zona Industriale",
+  "km_min": 579.844,
+  "km_max": 579.844,
+  "km_stimato": 579.8
+ },
+ {
+  "c_unv_pnt": 679,
+  "t_des": "Cerignola Est",
+  "km_min": 580.932,
+  "km_max": 590.81,
+  "km_stimato": 585.9
+ },
+ {
+  "c_unv_pnt": 605,
+  "t_des": "Allacciamento A16/A14",
+  "km_min": 591.6,
+  "km_max": 607.3,
+  "km_stimato": 598.5
+ },
+ {
+  "c_unv_pnt": 586,
+  "t_des": "Canosa",
+  "km_min": 606.3,
+  "km_max": 608.8,
+  "km_stimato": 607.5
+ },
+ {
+  "c_unv_pnt": 588,
+  "t_des": "Andria-Barletta",
+  "km_min": 635.0,
+  "km_max": 635.0,
+  "km_stimato": 635.0
+ },
+ {
+  "c_unv_pnt": 589,
+  "t_des": "Trani",
+  "km_min": 635.68,
+  "km_max": 635.68,
+  "km_stimato": 635.7
+ },
+ {
+  "c_unv_pnt": 692,
+  "t_des": "Gioia del Colle",
+  "km_min": 713.3,
+  "km_max": 723.55,
+  "km_stimato": 719.0
+ },
+ {
+  "c_unv_pnt": 693,
+  "t_des": "Mottola-Castellaneta",
+  "km_min": 715.5,
+  "km_max": 730.6,
+  "km_stimato": 722.8
+ },
+ {
+  "c_unv_pnt": 694,
+  "t_des": "Taranto Nord",
+  "km_min": 725.6,
+  "km_max": 736.7,
+  "km_stimato": 730.5
+ },
+ {
+  "c_unv_pnt": 695,
+  "t_des": "Taranto",
+  "km_min": 739.7,
+  "km_max": 739.7,
+  "km_stimato": 739.7
+ }
+]

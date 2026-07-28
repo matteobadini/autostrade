@@ -1,0 +1,3304 @@
+Temporary account ready:
+	Account: Sly Cow (reused)
+	Claim within: 57 minutes
+	Claim URL: https://dash.cloudflare.com/claim-preview?claimToken=pRXR2T0A119cJ2-wm6vp-OfWJM4qedqb_OuETiX_R-w
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256714793,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22550a36883ed16",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "ZpVrw15GkbYsKoG0OtPmtQTV0/DZHprvMPF+E64g+Lw=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "b9ec9640b0480c608473ee7d05048c8d5bb62baa42a3e687f320a3554f56d9ad",
+                    "serverHandshake": "ae807b3aac67300d3e662be0b212b6d1c90f4b28ebb7e46b6437ad60bfadafc8",
+                    "clientFinished": "4a39d3ec6604efffeae948a9a7563c9217edd835d6cbd8025318e18edca864b8",
+                    "serverFinished": "ee269cf5ee14841b2c8bbc883279eb7c1f4283d1cf77dbe2e0ebe8f2a2fad99c"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 228629
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256714883,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22550a3fbdfeddb",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "8yC3zKFBm5yW4PWRivLrBBaJI3x5ofCwVUDmZTGrxlE=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "eef94c2145efc8d6996d131d12d74364795c4ba4bdb66f99f71b3932362c8b9d",
+                    "serverHandshake": "47547a4efe5103732e985357cc9a20bfbc2a1137c84c19c325befdc8eb3e4983",
+                    "clientFinished": "19da4ab4efc56ae6e2c267a3c31b826f5f3a15aa43a68f36c29775a1b9a3ac3d",
+                    "serverFinished": "8f003656abeb529e057c356ba6b5dbe318ff09b3b70a32463da60cbd48496983"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 230993
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256715246,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22550a64ee3ee76",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "4dW0A9kHL3bctFAf7FK50mhoPTqRGhTMDhNDCtLZEAo=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "9a23e89859113056c04c73435973cd1e83544e31f3389c1c08f929a9d92fa0e6",
+                    "serverHandshake": "b3ca0b8513c22a167a69e3619daa489f7ea877442cf013ce00fb89f7c946fbaa",
+                    "clientFinished": "012f55b6b72f1c35ec4f530f1bc7a8137d70a00e1673fbb7c6e4c765c1ef497d",
+                    "serverFinished": "2d013e03acc596d9d691f160f971671503f418a6c1a1843ca7c7aa09ae600d6d"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 228281
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 2,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256715338,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22550a6d8a4ee65",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "0RIpR20Hva/B4ys0D9GXpRkvSjvfz6XOaIHoe2ZCyxA=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "3aa0227fa145069b05778713202df05374d0d562617579623b5753dca83b0d96",
+                    "serverHandshake": "d33a6b691b837d0e84805f74c12c31a200ba312b350c2a4177ef1877b1d697bc",
+                    "clientFinished": "e37166fdb7bacb0b0ef940af1af2747b9b0c756f35b2c87ff83ac9e535aa010b",
+                    "serverFinished": "51de2010f5ac020166fe38371989c5d35751ea04c558fbe6331954c0e89bf903"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 224280
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 4,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256715431,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22550a7681dedb4",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "TJWCQvGwj+vfd+/o2PoynBYX/I6pafn8FZkTXFbpBTY=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "bcbc136e3305b4605966a9f606f5e461050fedd9c814a0552a6940a26d6a1569",
+                    "serverHandshake": "4d78d22f41312bc4f16d6ff4c7ac604e93a820adaec103cd727cbf9ed3b9f542",
+                    "clientFinished": "536cc1fced889ff5ddf54b7b823d37446bd177e2752df543e784db0fda80cbae",
+                    "serverFinished": "93783afdfab392cbd8d170d3fdbacf7dfa2d47767cc514229ed30942140b23bf"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 223339
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256715532,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22550a80a7bed97",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "Sn2LyDGpva8eIhfaAP2ybznEIVyZKWie+Jsgf8xjx1s=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "ffaf263e390a53fb340b41c717fc8010249b00d6c802a836b9d9e35fe4878f37",
+                    "serverHandshake": "a7b1e47ae4a41db8c3fd6c3ba9229ab2bd62ce0a089804e4dd3f84fc2e293b8f",
+                    "clientFinished": "9d32b8e1ccd0ca9852a6a84508fb8a562626b93ace0a4de98987a44bb87053e5",
+                    "serverFinished": "c5b24b95fa9e787033ebb688240403a09c18c3790a66264a4c28c7886f905c4c"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 228113
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 10,
+    "cpuTime": 10,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256715634,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22550a8ac8f0e12",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "+TRcOZCNy6SEXk/BqDbfBrDtc/FH2gkVE/LSgOc2U2k=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "3f70ed5934a23396c750844c7e6132c4227d186d859191f92269019cf21c68b8",
+                    "serverHandshake": "0fb7fc663c646a1913b69c9181eefaf989b07e5fed0bfabcd9c5c4354c27ac47",
+                    "clientFinished": "80408322f042d34a3a930f07c8b570067fbf88bc604b35ee1112ca718b97aae7",
+                    "serverFinished": "97884c5ade7b25cb36c2f7c02cfdef84de55595a513018674fde72fc32c21bbc"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 229277
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256755706,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551a32900ee7a",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "Ak+K8pdoOuDczAF8KQCGar6YBP8NpHRJbmEEIapUMWY=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "23fc62b1049513d99e219d86b907ab27b3aecd692737c758e26d7c75468981c8",
+                    "serverHandshake": "4322582e93a4f2a7241b9d0e9de7ac127563575a70cccef2b9921d6fd241d648",
+                    "clientFinished": "1778deb5a8e31239f914b53610f7503e5b7cb730ca46c41e7df536a42e0c8b41",
+                    "serverFinished": "f6d06f02ad2d0484ff048db9e83371a6a628f8b87fb7c456fc775ec53d2b3a49"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 213663
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256756234,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551a679eaed5f",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "mTKiEigsMmIo8FpPMEr2PK7C9lKkL54D/74FBvq2qII=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "4aba33f80ad85c3960f2a65f1714a6066f27bd12dc60fc53673a0c84ceb976cf",
+                    "serverHandshake": "55e716c54bea17725bb9f5f8380ff02fca407fd566e99924bbeffc1b36190c3a",
+                    "clientFinished": "282af535f7f7c9c724324aac65104ce692a01492657956e3396a859417f7a99c",
+                    "serverFinished": "61d5c7f669f0e5e43d5d098874f31109a8b9df606843eb07a4f74a7d882b7d41"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 214718
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256756764,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551a9be5af48b",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "S1qd0Zk0yPt/ncE3JkPmO9wd5T8TBTdRMsTZq6Qw0fg=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "24be5329b9035a47043cbf7b06e4fc4b708a79d76228a5c69539f494917092a8",
+                    "serverHandshake": "b6d95cc8df2576848c4d12f193bc2cccd9f79cd87c1d4e92a1d69dcfb3e280f4",
+                    "clientFinished": "39fd9e2847c3018ea958550b7d5b710d6bfc28a1d42bea3b75bcbe8a0762f914",
+                    "serverFinished": "c8f1334bee502ec348567b0e35e9e063b43a6dfe9b5554584e090ef08501d813"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 224816
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256757299,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551ad1bd5ee9d",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "55Yg8zdbYNrnTjYCJdMFO5v+rW/mWkhsGctTyGz7K8E=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "2dac1a4ec4a02246e25b2a1b9b927d702a05d69793641d524c70a5b1a5d4f282",
+                    "serverHandshake": "ef6194189f36de81c220a3507a3dadb369292341022c48d71e217526073cd4b1",
+                    "clientFinished": "aea6c11aa151f04bc8b3954b1f6daf44bf1b96d1fb8655fca6952ecc9b380ce9",
+                    "serverFinished": "1015ffae4a766d4263fd87afb41e5c65e36bec7c5c5841b3c08882ef849593fc"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 215392
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256757831,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551b06c9fee4f",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "P4Mo3xiPieveenyuavJVxdN6sJ02J+dhCIZR4HfnXTQ=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "75a8343276d31214f9d58093ab66db1fa40651ae00632b5b6ed6b27d7d2336f4",
+                    "serverHandshake": "959135d60c4aa6ceabbd63a8709dbd1e6e6fa83d1289fc85c13789cafdeb85a3",
+                    "clientFinished": "a755fb13bcf4664649dc9ad7e59377d6a21a031fd4db587179d077f98857cc20",
+                    "serverFinished": "1c445ffac9427eeef6d9ea323ca148ed3edf9b96256ac402d2d9842ec446a809"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 227076
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 2,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256758364,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551b3bcafedab",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "Ug0BFC9/OmPyelZ/MPGu1b+TUdbWSyz9ZmlOSxc1p0Q=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "0e425fafa6f9c05c88ea2411679d9ba8c13ca0584ce487625d263f79fceab55b",
+                    "serverHandshake": "0fb067c9373cd142528c8312f7f9ca67fb6f3a07fd439a7fbe05bdcf9c4a1aa1",
+                    "clientFinished": "67eff086b4e489cd279ec1f35a93d95f268504bde786a43f2ac4ecc4c3a37682",
+                    "serverFinished": "f4a10d8435a0bd04f0eb0f24b666bf4c0b2a631f2381a78e04c6769954444135"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 224504
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256758893,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551b70efb5183",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 19,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "+0PZBcFoPTT9YChpqhhk52A1iMFxNfiFMHeJmJeGJP4=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "0f88749b932120f13db073d37d9ce11ad9cbe95de162f91fdd407a043c3dbc77",
+                    "serverHandshake": "65025caef02d3713afc3e47402efce50f6909f8e7affbf8d29efae523ee30b14",
+                    "clientFinished": "4841a6c9eae77cd79ced77a73dd8908c3e2a90086033bb12f55956f89c8dfd04",
+                    "serverFinished": "aab06f8fc4d3e5b339319808ce32d1c27e93ff7b2925707454417015942c4e2b"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 230374
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 2,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256759426,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551ba6a60ed90",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "e95pMjh98txHsm+RhlrVWaMlflZnblBnK+p+UcmE9dA=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "82bcc0cf7f3a42aeae9a3a6a9bbbac2ac58c1db85ebd3d3f9568c1f5500d889c",
+                    "serverHandshake": "e62f174fe3f4c62d3c9dff3602c64cadb97ad6dfbfb9377720c1907b820d822b",
+                    "clientFinished": "b9dcc03397e921b63b6dfa64135f1a93862ca514a297ea8b3b5c4aea3e9d8d96",
+                    "serverFinished": "33e170c2bb96f519208164f80e9827a4685df1b5c564fe0a3f8068261d730864"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 230650
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256759970,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551bdcd4d7578",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "ttdDeB2Rf7tQe4Ko+BaDVm5mxwAloalvzKyKUexlxQ8=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "c309bfa7706c3bb7fb4d3e677e7d471f45c318539ca13a0f685b21bcd4beb529",
+                    "serverHandshake": "2b8d49f4cd93319d43defbd8e51c5dfbe7a86ced7ed46f9c07b9484f1103e4a4",
+                    "clientFinished": "1fd4ad9ef6b60c3e4df39127cf570209077bc2f771bd14920b0cddc29ae51a8d",
+                    "serverFinished": "c1e7be18354db3d5400d26332e18b2f7982e64b10d5c601ef71081eaa566945a"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 224841
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256760501,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551c11a23e3b2",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "sD5ZXROhJCPR6OFjOMO5ngL9jrGTv1uW6s7XIM5jKOk=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "39109474f8d874b095aaacde97d6eb321bccf29046d4184b251f8c88a6c3b735",
+                    "serverHandshake": "cdfd81bf10f0b0002a26c6bd89d451e55402ff641ba4aa0138ea86dcf3edf4ac",
+                    "clientFinished": "16e6c70093e755e6208ce42fe3eea2e84318cb9cb5487a6b4af71ca23e9c0334",
+                    "serverFinished": "40fc6a9aa1efeddcc4c6a1c61190658e454464dad511f3ed8a854262d9a235a6"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 230650
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 5,
+    "cpuTime": 4,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256761042,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551c47ec00e4f",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "iHo/K2ttnNlFjbLEmZ7AsVLvY+Xm+ioI4X/rxfkBAPs=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "8866996b74ec6c21c14ede697dee9cbcbde60847529a2e3def64d1085611fe99",
+                    "serverHandshake": "3cef9b280c064c6d2182eaab34c8f339a31f40f2692880c263079dce1ef1715d",
+                    "clientFinished": "a778b714f1e9c78b26ee7b7d5b89199423c779c62bea036cb406467e9fa8a7b2",
+                    "serverFinished": "f58ecb07061f1547fa3e400df2396d3c513da382b7c2c640e7eeaf28913deef9"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 222981
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256761575,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551c7c9d90dff",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 19,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "BK3rJ/8nkRcl4L7HzeJwyL9SLL6dSEowpfqk9LOclM4=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "6a2af3877be45356c473e3474f43523bd10c65658256c011e6ee873fff5cca9f",
+                    "serverHandshake": "6a7151cf346cabc1104ee5c486294f6cf2a5a9f8234be5a50ceaf098ac414bb2",
+                    "clientFinished": "cac3acf378278de6203c5f8f259e4a9969fa0417037fb4e0c87fb50cd8d26da3",
+                    "serverFinished": "f89fec29d1943d5ea10bafc222904c8a33703aa064fa96c2c0b1f9408ceb9cba"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 233029
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256762095,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551cb0df93128",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "PhoucT2moYReWfzkIi0uMAtPezTEbT6/N75LHLwOhJI=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "752490ec663692a601ea2787e749258b8d736753c7139a022cdd9a6e82c712e1",
+                    "serverHandshake": "ffd35e8eb469de6bd32a0645c8256203017af9354a8828ff89eba631d4297467",
+                    "clientFinished": "9b71a1146d6e387a0fb002dfd22edd6affe42067fa5ae513237690346c3d7693",
+                    "serverFinished": "737b5ce668ba389b35786e3da8694800d81f5147a0ea486c6dd314ed5e3d4ad4"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 235389
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 5,
+    "cpuTime": 5,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256762617,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551ce4fb40d6e",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "Q/3jRLAOmTsaGBENmSj1mIAd7aaOAYufygD9JlZb2q0=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "7c398926fdadcb65cf92f463dd79d734c5d7034220b58d0f0aab0a9b4d5184c2",
+                    "serverHandshake": "7abff03cb612cf95778e577edcbab46943b2d533e367867d29e016650728f666",
+                    "clientFinished": "c2297c3abcd5caa5ab02e3b5ede42746d4950b66412cc893a29837a8259f371b",
+                    "serverFinished": "6d39431367e02720b686446953946fd82c028fa4ce24aeb1c579f9081b53007c"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 234652
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 15,
+    "cpuTime": 15,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256763149,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551d1a9c4baa5",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "yQPIrNMCuZZqSCNIWjvSv+u12ppUK5l0Shwj66sTZAE=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "b5e68e37695081d77a87bc29c2fef062a0a6eb2314dd2a329e4fee33d9f3c3b2",
+                    "serverHandshake": "9ffee30adaa2c9d9061b7ddee702f0303de83929ee3d738f4b5d56a2d01e1b8a",
+                    "clientFinished": "2b4f53d888f33b3a66ee9870f0215f63383fa8c4c8ef0e5b2b373d271f1cac79",
+                    "serverFinished": "63a8b2bb4c03b50264810656adf0719d5d297344a01414b28484701925001439"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 235527
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 2,
+    "cpuTime": 1,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256763680,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551d4f9f9ed66",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "iq6GBsPPQlFwKu3kbrAIX0hh9BWwKxj9Au2QDnjZ360=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "851dd9688bef7d19296215db0d449dd1d407a7920f73856a2ae6b15be9bf94ec",
+                    "serverHandshake": "f27c7fa5a0a7439dcba32273c88cfff201289b2787eda0dd9d830a9759df9b2d",
+                    "clientFinished": "7cb2a69cba324b32a4e51d3fcd73dc0e82da1236741e999c9ce078f1e6e1e599",
+                    "serverFinished": "8da2c042b6307faf854ae36ac37484dff2e8edda09826612c603a4486c261384"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 216164
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 4,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256764208,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551d84e033d3b",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "+K8TikXHK7+eoq0MLHu4lBvOUpZbO0xooBIrlTKxEbE=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "00512f03827a55ce2da1e155975b396e9238e97907e1d93531fc9a95779f706b",
+                    "serverHandshake": "fd8ccce6c6ba476b21ec3b5cb8781f4ef82fc91a6f69dc770543cfdb3b73a04b",
+                    "clientFinished": "3e15a1f9df2147e240d7f55cdd178920b093c46db446782e640f75e0689db05e",
+                    "serverFinished": "257480727dd43f311e73300af20982640a6cd58feacb9c19ebab7906db53e9a3"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 230034
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 4,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256764742,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551db997583ac",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "PM7ONMOJfD0t0ZafJSxCD7qwEWzdDZkvHJwHbdgeSpc=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "f81962d37f8890f0fb9f940d127a1d9361a5483c5d5c19488f02a35ab7b05273",
+                    "serverHandshake": "213587a68947bf3c3d9c0102b18bad1d7d1e8ca06f57085e66e16fe2619c0eff",
+                    "clientFinished": "42875752d5c8eb65e82345818783718b92c0a87baff51d42024dbd8e69d179df",
+                    "serverFinished": "217592d236e38e4baa26338b132643ce6f6f83b3bb4d5e9a5bd89c075c726b35"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 232493
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 4,
+    "cpuTime": 4,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256765276,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551deefb5525c",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "yHSmrdAUptrdphYC2WEZsilE4nLBechng8i4+qQibf8=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "a13dbb3889ce0b856a50711d544afd6ed02866320418ea07ff019c4e95283f2f",
+                    "serverHandshake": "f2991cb3d62bfd8a87f5c6e64e28ecff06b075696328e2953f508e4171908bdf",
+                    "clientFinished": "73a96c8456b8091b14d12be8d8aac395f969db52744f4e5c61f615491256e692",
+                    "serverFinished": "968075b8b5b83a71c508637acf5bce80b27152326054abb0a5b384d5ea2bdebf"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 210504
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256765814,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551e24b06ed2f",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "NVdU6KxPyIGU5iD6r/XE4Z4jTsuLuGaCDGsrF2jEkpo=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "e129ef5dc0bb25c720be1ee5f77b69a15a63d39961a96930b2ca0d44fd380b08",
+                    "serverHandshake": "b6eadae6e3a3652d26a4f45456b546a77ed9aaebb6c932a3a9297f272ddbbf73",
+                    "clientFinished": "27da69142f2f7454b77479ee2b68d6b60301daefaa831332f85f04adde2be830",
+                    "serverFinished": "8f18e6491e7f7b411cb8468c2104fd9cb2977a875b8a18278605838305d7547c"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 226808
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256766340,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551e5998fedc0",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "z8olIXYQFz+3xC775/kEWIsza8GwY2qkadSa+ERgkx8=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "4cfce64fb59b7233561f3b8becf888c35efa4dcc70d1e5eefea5b3ad2e78484a",
+                    "serverHandshake": "956029bcb261c5d186b739f65d7ae318ed2486c3f7fcb42368c69a580aa9b432",
+                    "clientFinished": "d25eb14e5eea20cb9fd7861052df7de7103f200ee2d3452847872527fb06b08d",
+                    "serverFinished": "e7a24f47d3858aa7c1add92ba797845bae61d402fafb23e8fc3ca7f125175961"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 214706
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 4,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256766863,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551e8daa31575",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "O8GjKtxsfR3bWXl0bvbmJnTABmh7Z6CFR1Fdv53RBZs=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "cbcf6fc68ffe1a971f93a38727d923fff2b8efc5635161c5f3b77d139830bb0b",
+                    "serverHandshake": "544ae6ddc29e9f3a9d7d2a28afe59b5283929ad991dfc2297a9217087871e34d",
+                    "clientFinished": "b930a09bd6b08e1db2551817593204e37ebbba7e97083c65573238bed1ee2a6a",
+                    "serverFinished": "bf8b995f305bb9833a85f2786d58e0a865ff681bd47c0101ea3e7fbedabff242"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 233392
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256767380,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551ec1b34eea1",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "LcI2HubhXhspSufQg5+nLRalvc3F9RJzn1XoVsmFWoM=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "aca96872cff6b89f823f2c9f6edbf7f8da51221fdc39583e29b9e0260516214d",
+                    "serverHandshake": "29bbff084f1ba078afaf2803477540935a32ce9e5bec1442001ab69181bb17f0",
+                    "clientFinished": "c4d5f8ed22944b504c2906ccd928b6e05b1c57a6218b8c467d4385f43ed8355f",
+                    "serverFinished": "974d36a53412e3f0cd3dc855e6f3dbbf4030d018fddba20154e1c5abdf938092"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 229225
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 3,
+    "cpuTime": 2,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256767908,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551ef69686c5d",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "dLQPhl47ioLH6ao5VkzjZWEyNhEsYLmHrQSbEYOrDG4=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "235e934222338852fb9f23a89794bb3639e9227bd21e9e1c2c78900f127b6f46",
+                    "serverHandshake": "af5f106dca195ff38a4aba0fb35a7d5be4b0c76c1a7a3db06d1d45ec5b925829",
+                    "clientFinished": "5b919965348fc2722cf3e4426b80d234f1abac3432cc5707192993ae94d5084f",
+                    "serverFinished": "6cf1dc839bd0add9c03133314a5f0b37c2bffe6ee2b22816679a956518a72296"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 236435
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 4,
+    "cpuTime": 3,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "ca69ba18-0dcd-43e3-874f-c8fc66169b21"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256768444,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a22551f2b8d5ed22",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 17,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "gifCUeRu9djK7ABTVZCE3ijBPykaHfFqRSn/9TrgmC8=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "82fe10aebc580046f29ac6871ff49943be273c2bd2b80e7bae2b8d3d36be3f79",
+                    "serverHandshake": "3b56964b5c30bcb33aa87af85ee81516f3e79a25cbbfa04c15c419d82c8176dc",
+                    "clientFinished": "2e741024f805d57b014229b40261627715b6f80d597a9c811a2032a08da34cd0",
+                    "serverFinished": "77d939a359fac0e9ebe950d6eb3f0befb4f1d2256d4d5f14bb1c2a4a3ba70895"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 235157
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}
+{
+    "wallTime": 19,
+    "cpuTime": 18,
+    "truncated": false,
+    "executionModel": "stateless",
+    "outcome": "ok",
+    "scriptVersion": {
+        "id": "235edebd-2e6a-45cd-b44f-042affd89468"
+    },
+    "scriptName": "prova-stack-a14",
+    "diagnosticsChannelEvents": [],
+    "exceptions": [],
+    "logs": [],
+    "eventTimestamp": 1785256820835,
+    "event": {
+        "request": {
+            "url": "https://prova-stack-a14.sly-cow-53d.workers.dev/mcp",
+            "method": "POST",
+            "headers": {
+                "accept": "application/json, text/event-stream",
+                "accept-encoding": "gzip, br",
+                "cf-connecting-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2",
+                "cf-ipcountry": "IT",
+                "cf-ray": "a225533a28155f8e",
+                "cf-visitor": "{\"scheme\":\"https\"}",
+                "connection": "Keep-Alive",
+                "content-length": "103",
+                "content-type": "application/json",
+                "host": "prova-stack-a14.sly-cow-53d.workers.dev",
+                "user-agent": "curl/8.7.1",
+                "x-forwarded-proto": "https",
+                "x-real-ip": "2a01:e11:2440:18f0:80eb:3d26:7209:2be2"
+            },
+            "cf": {
+                "httpProtocol": "HTTP/2",
+                "requestPriority": "weight=16;exclusive=0;group=0;group-weight=0",
+                "edgeRequestKeepAliveStatus": 1,
+                "requestHeaderNames": {},
+                "clientTcpRtt": 18,
+                "clientQuicRtt": 0,
+                "colo": "MXP",
+                "asn": 29447,
+                "asOrganization": "Iliad IT",
+                "country": "IT",
+                "isEUCountry": "1",
+                "city": "Milan",
+                "continent": "EU",
+                "region": "Lombardy",
+                "regionCode": "25",
+                "timezone": "Europe/Rome",
+                "longitude": "9.18951",
+                "latitude": "45.46427",
+                "postalCode": "20121",
+                "tlsVersion": "TLSv1.3",
+                "tlsCipher": "AEAD-CHACHA20-POLY1305-SHA256",
+                "tlsClientRandom": "RLpvLHWpuf7d3z2+3wWdZpTUH3hFASC+3aByRlSj7rM=",
+                "tlsClientCiphersSha1": "eDGmD1H99AwNYzOR+7eoGLo6eLU=",
+                "tlsClientExtensionsSha1": "Ub+nUmIm1U57hdNSUph0R+kx9Gc=",
+                "tlsClientExtensionsSha1Le": "NMNf2YIpLBhtroOEBooGFi+jtJ8=",
+                "tlsExportedAuthenticator": {
+                    "clientHandshake": "ea9ecdd6bfd3311e7d32a800c05cff57196b125580dd163585877b34f442e019",
+                    "serverHandshake": "3cb89683d4cc174a4abc113aba7fba91bc24977adb42e4c59c5ff906f94e5a6d",
+                    "clientFinished": "b4fc07a7a7729d6db8b50c6dfe613d4e752538201835f17cdd4f5fc76394e8bb",
+                    "serverFinished": "ab2ac250d4c960fdb44c9b6e58228500b4b2a34d1b5839b9fd8eff0db066f0d3"
+                },
+                "tlsClientHelloLength": "340",
+                "tlsClientAuth": {
+                    "certPresented": "0",
+                    "certVerified": "NONE",
+                    "certRevoked": "0",
+                    "certIssuerDN": "",
+                    "certSubjectDN": "",
+                    "certIssuerDNRFC2253": "",
+                    "certSubjectDNRFC2253": "",
+                    "certIssuerDNLegacy": "",
+                    "certSubjectDNLegacy": "",
+                    "certSerial": "",
+                    "certIssuerSerial": "",
+                    "certSKI": "",
+                    "certIssuerSKI": "",
+                    "certFingerprintSHA1": "",
+                    "certFingerprintSHA256": "",
+                    "certNotBefore": "",
+                    "certNotAfter": "",
+                    "certRFC9440": "",
+                    "certRFC9440TooLarge": false,
+                    "certChainRFC9440": "",
+                    "certChainRFC9440TooLarge": false
+                },
+                "verifiedBotCategory": "",
+                "edgeL4": {
+                    "deliveryRate": 228992
+                }
+            }
+        },
+        "response": {
+            "status": 200
+        }
+    }
+}

@@ -1,0 +1,5697 @@
+{
+ "_fonte": "https://viabilita.autostrade.it/json/kpi/corsie_2026_7.json + kpi/tdp_2026_7.json",
+ "_data_estrazione": "2026-07-28",
+ "_n_nodi": 472,
+ "nodi": [
+  {
+   "c_unv_pnt": 2,
+   "nome": "FADALTO-S.CROCE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 66.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3,
+   "nome": null,
+   "nomi_candidati": [
+    "A8 D - ARONA",
+    "ALL. A26",
+    "ARONA",
+    "LAGO MAGGIORE"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 165.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 8,
+   "nome": "TORRIMPIETRA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A92",
+     "km": 14.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 14,
+   "nome": null,
+   "nomi_candidati": [
+    "A12/ROMA-FIUMIC",
+    "MACCARESE FREG."
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A92",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 22,
+   "nome": "SV. BELLUNO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 77.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 24,
+   "nome": "SV. CARPUGNINO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 181.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 25,
+   "nome": "SV. DI BAVENO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 189.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 26,
+   "nome": "ALLAC. S.S. 34",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 194.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 27,
+   "nome": null,
+   "nomi_candidati": [
+    "ALLAC. S.S. 34",
+    "ALLACC. S.S. 33"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 197.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 36,
+   "nome": "BOLOGNA CASAL.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R14",
+     "km": 0.8
+    },
+    {
+     "c_ram": "T06",
+     "km": 0.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 37,
+   "nome": "SV. 2 BORGO P.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 3.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 39,
+   "nome": "BORGOMANERO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 153.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 42,
+   "nome": "SESTO CALENDE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D08",
+     "km": 11.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 49,
+   "nome": "LAGO MAGGIORE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 166.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 50,
+   "nome": "BELLUNO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 75.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 59,
+   "nome": "CESENA NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 93.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 68,
+   "nome": "SV.4BIS AEROPOR",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 9.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 69,
+   "nome": "SV. 5 Q. LAME",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 12.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70,
+   "nome": "SV.6 CASTELMAG.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 13.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 71,
+   "nome": "AL.COMPL.BO/A13",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R13",
+     "km": 0.0
+    },
+    {
+     "c_ram": "T06",
+     "km": 14.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 72,
+   "nome": "SV. 7 BO CENTRO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 14.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 73,
+   "nome": "SV. 7 BIS SS64",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 15.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 74,
+   "nome": "SV. 9 S. DONATO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 17.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 75,
+   "nome": "SV.10Z.I.ROVERI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 17.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 76,
+   "nome": "SV. 11 S.VITALE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 19.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 77,
+   "nome": "SV. 11 BIS",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 19.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 78,
+   "nome": "SV. 12 SS65",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 20.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 79,
+   "nome": "SV. 13 SS9",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 21.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 81,
+   "nome": "ALL. A1/A22",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 155.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 97,
+   "nome": null,
+   "nomi_candidati": [
+    "A4 - VIALE MARCONI",
+    "MONZA",
+    "TG. NORD",
+    "VIALE MARCONI"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R03",
+     "km": 13.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 104,
+   "nome": null,
+   "nomi_candidati": [
+    "A4 - MILANO EST",
+    "A4 - VIALE MARCONI",
+    "SV. SESTO S.G.",
+    "TG. NORD",
+    "TG. NORD - A4"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 138.1
+    },
+    {
+     "c_ram": "R03",
+     "km": 13.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 120,
+   "nome": "SV.S.S.9",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R01",
+     "km": 0.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 140,
+   "nome": "BESNATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D08",
+     "km": 4.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 142,
+   "nome": "SV. DI CORMANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 129.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 145,
+   "nome": "A8/TG OVEST MI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 6.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 146,
+   "nome": "MILANO SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 8.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 148,
+   "nome": "FIORENZA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 125.5
+    },
+    {
+     "c_ram": "A08",
+     "km": 0.0
+    },
+    {
+     "c_ram": "SC1",
+     "km": 0.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 149,
+   "nome": null,
+   "nomi_candidati": [
+    "BRESCIA OVEST",
+    "CC AUT/BS-PD"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 217.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 150,
+   "nome": null,
+   "nomi_candidati": [
+    "FIORENZA",
+    "SVINCOLO DI PERO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 125.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 167,
+   "nome": "ALL.A1/RAC.RM N",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 531.0
+    },
+    {
+     "c_ram": "D18",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 169,
+   "nome": "ALL.A1/RAC.RM S",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 576.3
+    },
+    {
+     "c_ram": "D19",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 175,
+   "nome": "NAPOLI EST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 13.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 186,
+   "nome": "AGRATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 145.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 187,
+   "nome": "MONZA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 138.9
+    },
+    {
+     "c_ram": "R03",
+     "km": 14.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 188,
+   "nome": "CAVENAGO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 150.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 190,
+   "nome": "CAPRIATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 160.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 192,
+   "nome": "DALMINE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 167.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 193,
+   "nome": "BERGAMO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 172.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 194,
+   "nome": "SERIATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 179.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 195,
+   "nome": "GRUMELLO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 187.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 196,
+   "nome": "PONTE OGLIO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 190.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 197,
+   "nome": "PALAZZOLO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 193.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 198,
+   "nome": "ROVATO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 201.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 200,
+   "nome": "OSPITALETTO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 206.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 202,
+   "nome": "BRESCIA OVEST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 215.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 204,
+   "nome": "MILANO NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 5.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 208,
+   "nome": "ALL. A8 / A9",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 10.7
+    },
+    {
+     "c_ram": "A09",
+     "km": 10.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 209,
+   "nome": "SV. CASTELLANZA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 18.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 210,
+   "nome": "SV. LEGNANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 16.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 211,
+   "nome": "SV. BUSTO ARS.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 24.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 212,
+   "nome": "GALLARATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 29.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 213,
+   "nome": "A8/DIR. GATTICO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 30.9
+    },
+    {
+     "c_ram": "D08",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 214,
+   "nome": "SV. CAVARIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 33.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 215,
+   "nome": "SV SOLBIATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 35.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 216,
+   "nome": "SV. CASTRONNO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 40.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 219,
+   "nome": null,
+   "nomi_candidati": [
+    "SV. LAGO VARESE",
+    "VARESE"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 42.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 224,
+   "nome": "SV LOMAZZO NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 25.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 226,
+   "nome": "FINO-MORNASCO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 29.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 227,
+   "nome": "COMO-GRANDATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 33.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 228,
+   "nome": "SV.COMO CENTRO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 33.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 229,
+   "nome": "SV.COMO M.OLIMP",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 39.42
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 230,
+   "nome": null,
+   "nomi_candidati": [
+    "CHIASSO",
+    "SV CHIASSO USC."
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 41.63
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 260,
+   "nome": "A01/TG.OVEST MI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 4.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 261,
+   "nome": "SV. MELEGNANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 8.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 262,
+   "nome": "SV. DI BINASCO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 8.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 266,
+   "nome": "BASSO LODIGIANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 49.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 271,
+   "nome": "NAPOLI NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 739.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 272,
+   "nome": "FIDENZA-SALSOM.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 90.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 274,
+   "nome": "PARMA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 110.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 275,
+   "nome": "SV. LAGO VARESE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 41.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 278,
+   "nome": "SV. SESTO S.G.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 136.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 279,
+   "nome": null,
+   "nomi_candidati": [
+    "A4 - MILANO EST",
+    "MILANO EST",
+    "MONZA",
+    "TG. NORD"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 138.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 280,
+   "nome": "TREVISO NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 22.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 282,
+   "nome": "CONEGLIANO V.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R64",
+     "km": 0.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 284,
+   "nome": "V.VENETO SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 52.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 285,
+   "nome": "V.VENETO N.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 58.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 287,
+   "nome": "UDINE NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A23",
+     "km": 26.0
+    },
+    {
+     "c_ram": "R34",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 289,
+   "nome": "GEMONA OSOPPO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A23",
+     "km": 44.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 290,
+   "nome": "CARNIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A23",
+     "km": 59.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 292,
+   "nome": "ALL. A1/A14 N.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 188.8
+    },
+    {
+     "c_ram": "A14",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 295,
+   "nome": "ALL.A14/RAC.CAS",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 9.0
+    },
+    {
+     "c_ram": "R14",
+     "km": 5.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 296,
+   "nome": "ALL.A14/A13",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 0.0
+    },
+    {
+     "c_ram": "A14",
+     "km": 14.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 297,
+   "nome": "BOLOGNA S.LAZZ.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 22.2
+    },
+    {
+     "c_ram": "T06",
+     "km": 22.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 299,
+   "nome": "IMOLA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 50.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 300,
+   "nome": "AL. A14/DIR. RA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 56.7
+    },
+    {
+     "c_ram": "D14",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 302,
+   "nome": "FAENZA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 64.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 303,
+   "nome": "ALL.A1/RAC.CAS.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 195.3
+    },
+    {
+     "c_ram": "R14",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 305,
+   "nome": "PADOVA INDUSTR.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 112.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 306,
+   "nome": null,
+   "nomi_candidati": [
+    "SV. PADOVA",
+    "SV.MARCO POLO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D13",
+     "km": 3.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 307,
+   "nome": "SS16 ADRIATICA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D14",
+     "km": 29.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 309,
+   "nome": "FORLI'",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 81.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 311,
+   "nome": "CESENA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 99.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 313,
+   "nome": "RIMINI NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 117.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 314,
+   "nome": "RIMINI SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 127.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 315,
+   "nome": "SV. SARONNO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 15.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 316,
+   "nome": "SV. TURATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 19.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 317,
+   "nome": "RICCIONE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 135.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 318,
+   "nome": "CATTOLICA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 143.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 322,
+   "nome": null,
+   "nomi_candidati": [
+    "ALL.  A57/A27",
+    "MOGLIANO VENETO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 330,
+   "nome": "MODENA NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 157.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 332,
+   "nome": "MODENA SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 170.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 335,
+   "nome": "PONTEBBA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A23",
+     "km": 92.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 337,
+   "nome": "UGOVIZZA TARV.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A23",
+     "km": 105.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 338,
+   "nome": "SV. MALBORGHET.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A23",
+     "km": 105.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 339,
+   "nome": "SV. TARVISIO S",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A23",
+     "km": 107.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 340,
+   "nome": "SV. TARVISIO N",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A23",
+     "km": 114.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 341,
+   "nome": null,
+   "nomi_candidati": [
+    "CONFINE STATO",
+    "SV. TARVISIO N"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A23",
+     "km": 119.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 345,
+   "nome": "BOLOGNA ARCOV.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 0.6
+    },
+    {
+     "c_ram": "R13",
+     "km": 0.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 346,
+   "nome": "BOLOGNA INTERP.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 7.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 348,
+   "nome": "ALTEDO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 20.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 350,
+   "nome": "FERRARA NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 41.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 352,
+   "nome": "OCCHIOBELLO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 49.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 354,
+   "nome": "ROVIGO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 70.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 355,
+   "nome": "BOARA-ROVIGO N.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 74.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 356,
+   "nome": "MONSELICE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 88.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 357,
+   "nome": "TERME EUGANEE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 95.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 360,
+   "nome": "FIORENZUOLA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 74.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 362,
+   "nome": "PADOVA SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D13",
+     "km": 0.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 364,
+   "nome": "SV. COTIGNOLA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D14",
+     "km": 9.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 367,
+   "nome": "FORNACE Z.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D14",
+     "km": 26.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 370,
+   "nome": "TREVISO SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 13.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 372,
+   "nome": null,
+   "nomi_candidati": [
+    "ALL. RM N./GRA",
+    "SV. SETTEBAGNI"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D18",
+     "km": 22.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 373,
+   "nome": null,
+   "nomi_candidati": [
+    "ALL.A1/VDV NORD",
+    "ALL.A1/VDV NORD - LA QUERCIA",
+    "CC TR3-TR4",
+    "SASSO MARCONI"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 210.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 374,
+   "nome": "RIOVEGGIO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 222.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 375,
+   "nome": "PIAN DEL VOGLIO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 237.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 376,
+   "nome": "RONCOBILACCIO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 242.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 380,
+   "nome": "CALENZANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 278.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 382,
+   "nome": "FIRENZE NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 279.9
+    },
+    {
+     "c_ram": "R11",
+     "km": 6.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 384,
+   "nome": "FI IMPRUNETA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 295.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 385,
+   "nome": "FIRENZE SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 300.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 387,
+   "nome": "INCISA REGGELLO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 319.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 389,
+   "nome": "VALDARNO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 335.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 390,
+   "nome": "AREZZO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 358.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 392,
+   "nome": "MONTECATINI T.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 39.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 393,
+   "nome": "CHIESINA UZZAN.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 46.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 394,
+   "nome": "ALTOPASCIO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 49.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 396,
+   "nome": "LUCCA EST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 66.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 398,
+   "nome": "ALL. A11/A12 PI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 81.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 399,
+   "nome": "PISA NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 81.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 400,
+   "nome": null,
+   "nomi_candidati": [
+    "BIVIO A11-SS1",
+    "PISA NORD"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 81.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 402,
+   "nome": null,
+   "nomi_candidati": [
+    "FI-PERETOLA",
+    "SV. SESTO F.NO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 403,
+   "nome": "SV. SESTO F.NO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 1.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 405,
+   "nome": "ALL. A1/A11",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 280.4
+    },
+    {
+     "c_ram": "A11",
+     "km": 5.15
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 406,
+   "nome": "FIRENZE OVEST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 4.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 408,
+   "nome": "PRATO OVEST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 16.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 409,
+   "nome": "PISTOIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 27.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 411,
+   "nome": "MONTE S. SAVINO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 371.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 413,
+   "nome": "VALDICHIANA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 385.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 415,
+   "nome": "CHIUSI-CHIANC.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 409.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 417,
+   "nome": null,
+   "nomi_candidati": [
+    "CANOSSA-CAMPEG",
+    "CC TR2-TR3",
+    "PARMA"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 119.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 419,
+   "nome": "MAGLIANO SABINA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 500.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 420,
+   "nome": "ORTE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 491.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 422,
+   "nome": "ATTIGLIANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 479.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 424,
+   "nome": "ORVIETO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 451.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 425,
+   "nome": "FABRO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 427.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 434,
+   "nome": null,
+   "nomi_candidati": [
+    "GRA/ROMA SUD",
+    "SV. TORR.VA RM"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D19",
+     "km": 20.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 440,
+   "nome": "FROSINONE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 624.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 442,
+   "nome": "MACCARESE FREG.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A92",
+     "km": 11.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 443,
+   "nome": "ROMA OVEST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A92",
+     "km": 11.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 444,
+   "nome": "SV. CERVETERI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A92",
+     "km": 27.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 446,
+   "nome": "SV.SANTA SEVERA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A92",
+     "km": 41.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 447,
+   "nome": "CIVITAVECCHIA S",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A92",
+     "km": 52.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 448,
+   "nome": "AURELIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A92",
+     "km": 52.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 449,
+   "nome": "SV. CIVITAVECC.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A92",
+     "km": 57.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 453,
+   "nome": null,
+   "nomi_candidati": [
+    "ALL. A4/A13",
+    "PADOVA INDUSTR."
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 116.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 455,
+   "nome": "ROMA SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D19",
+     "km": 14.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 457,
+   "nome": "MONTEP. CATONE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D19",
+     "km": 10.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 458,
+   "nome": "SAN CESAREO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D19",
+     "km": 5.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 459,
+   "nome": "VALMONTONE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 586.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 460,
+   "nome": "COLLEFERRO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 592.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 461,
+   "nome": null,
+   "nomi_candidati": [
+    "CC TR4-TR5",
+    "CHIUSI-CHIANC.",
+    "CHIUSI-CHIANCIANO TERME",
+    "FABRO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 417.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 462,
+   "nome": "ANAGNI-FIUGGI T",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 603.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 465,
+   "nome": "ALL.A7/A10",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A07",
+     "km": 131.7
+    },
+    {
+     "c_ram": "A10",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 466,
+   "nome": "GENOVA OVEST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A07",
+     "km": 132.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 468,
+   "nome": null,
+   "nomi_candidati": [
+    "GENOVA",
+    "GENOVA OVEST"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A07",
+     "km": 133.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 469,
+   "nome": "GENOVA AEROP.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A10",
+     "km": 2.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 470,
+   "nome": "GENOVA PEGLI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A10",
+     "km": 6.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 471,
+   "nome": "GENOVA PRA'",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A10",
+     "km": 10.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 472,
+   "nome": "ALL. A10/A26",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A10",
+     "km": 12.6
+    },
+    {
+     "c_ram": "A26",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 473,
+   "nome": "ARENZANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A10",
+     "km": 20.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 475,
+   "nome": "VARAZZE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A10",
+     "km": 26.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 476,
+   "nome": "CELLE LIGURE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A10",
+     "km": 32.35
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 477,
+   "nome": "ALBISOLA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A10",
+     "km": 36.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 479,
+   "nome": "ALL. A7/A12",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A07",
+     "km": 128.7
+    },
+    {
+     "c_ram": "A12",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 480,
+   "nome": "GENOVA EST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A12",
+     "km": 4.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 481,
+   "nome": "GENOVA NERVI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A12",
+     "km": 11.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 483,
+   "nome": "RECCO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A12",
+     "km": 22.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 484,
+   "nome": "RAPALLO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A12",
+     "km": 28.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 485,
+   "nome": "CHIAVARI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A12",
+     "km": 38.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 486,
+   "nome": "LAVAGNA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A12",
+     "km": 41.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 487,
+   "nome": "SESTRI LEVANTE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A12",
+     "km": 48.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 491,
+   "nome": "MASONE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 14.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 493,
+   "nome": "OVADA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 29.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 495,
+   "nome": "ALESSANDRIA SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 59.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 496,
+   "nome": "ALL. A26/A21",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 66.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 498,
+   "nome": "CASALE MON.SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 89.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 499,
+   "nome": "CASALE MON.NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 94.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 500,
+   "nome": "PRATO EST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 9.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 502,
+   "nome": "VERCELLI OVEST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D36",
+     "km": 8.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 505,
+   "nome": "ALL. A26/A26-7",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 45.3
+    },
+    {
+     "c_ram": "D26",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 507,
+   "nome": null,
+   "nomi_candidati": [
+    "ALL. A10/A6",
+    "SAVONA VADO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R24",
+     "km": 44.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 509,
+   "nome": "SV. SETTEBAGNI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D18",
+     "km": 19.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 510,
+   "nome": "FIANO ROMANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D18",
+     "km": 4.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 511,
+   "nome": "ROMA NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D18",
+     "km": 3.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 541,
+   "nome": null,
+   "nomi_candidati": [
+    "ALL. A4/A26-4",
+    "VERCELLI OVEST"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D36",
+     "km": 31.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 543,
+   "nome": "FERMO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 279.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 544,
+   "nome": "NOVI LIGURE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D26",
+     "km": 7.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 546,
+   "nome": null,
+   "nomi_candidati": [
+    "ALL. A7/A26-7",
+    "NOVI LIGURE"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D26",
+     "km": 17.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 547,
+   "nome": null,
+   "nomi_candidati": [
+    "SERRAVALLE S.",
+    "VIGNOLE"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A07",
+     "km": 84.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 548,
+   "nome": "VIGNOLE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A07",
+     "km": 88.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 550,
+   "nome": "ISOLA DEL C.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A07",
+     "km": 100.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 552,
+   "nome": "RONCO SCRIVIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A07",
+     "km": 106.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 553,
+   "nome": "BUSALLA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A07",
+     "km": 111.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 555,
+   "nome": "GE BOLZANETO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A07",
+     "km": 125.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 586,
+   "nome": "CANOSA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 610.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 588,
+   "nome": "ANDRIA-BARLETTA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 626.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 589,
+   "nome": "TRANI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 638.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 604,
+   "nome": "CERIGNOLA OVEST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 159.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 605,
+   "nome": "ALL. A16/A14",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 602.7
+    },
+    {
+     "c_ram": "A16",
+     "km": 172.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 606,
+   "nome": "SV. BARI Z.I.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D94",
+     "km": 672.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 607,
+   "nome": "SV. MODUGNO(BA)",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D94",
+     "km": 673.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 609,
+   "nome": "BARI NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 672.2
+    },
+    {
+     "c_ram": "D94",
+     "km": 672.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 610,
+   "nome": null,
+   "nomi_candidati": [
+    "ALL. A14/TG BA",
+    "SV. MODUGNO(BA)"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D94",
+     "km": 676.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 611,
+   "nome": "FRANCAVILLA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 392.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 613,
+   "nome": "ORTONA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 403.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 614,
+   "nome": "LANCIANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 413.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 615,
+   "nome": "VAL DI SANGRO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 421.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 617,
+   "nome": "VASTO SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 453.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 620,
+   "nome": "TERMOLI MOLISE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 476.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 622,
+   "nome": "PESARO-URBINO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 144.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 623,
+   "nome": "PESARO-URBINO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 155.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 625,
+   "nome": "FANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 173.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 626,
+   "nome": "MAROTTA-MONDOLF",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 185.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 629,
+   "nome": "ANCONA NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 213.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 630,
+   "nome": "ANCONA S.-OSIMO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 230.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 632,
+   "nome": "LORETO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 245.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 633,
+   "nome": "CIVIT-MARCHE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 262.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 638,
+   "nome": "PEDASO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 287.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 640,
+   "nome": "S.B.DEL TRONTO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 311.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 642,
+   "nome": "GIULIANOVA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 334.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 644,
+   "nome": "ROSETO ABRUZZI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 344.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 645,
+   "nome": "ATRI PINETO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 351.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 647,
+   "nome": "ALL. A14/A25",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 377.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 648,
+   "nome": "PESCARA-CHIETI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 380.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 649,
+   "nome": "VASTO NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 436.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 650,
+   "nome": "CITTA' S. ANG.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 363.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 674,
+   "nome": "SAN SEVERO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 528.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 676,
+   "nome": "FOGGIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 554.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 679,
+   "nome": "CERIGNOLA EST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 589.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 681,
+   "nome": "CASERTA NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 733.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 683,
+   "nome": "CASERTA SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 740.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 684,
+   "nome": "SV. CASORIA NA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 754.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 686,
+   "nome": "MOLFETTA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 652.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 687,
+   "nome": "BITONTO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 663.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 689,
+   "nome": "BARI SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 677.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 690,
+   "nome": "ACQUAVIVA FONTI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 697.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 692,
+   "nome": "GIOIA DEL COLLE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 709.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 693,
+   "nome": "MOTTOLA-CAST.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 723.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 694,
+   "nome": "TARANTO NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 735.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 695,
+   "nome": null,
+   "nomi_candidati": [
+    "ALL. A14/SS7",
+    "ROT.PALAGIANELL"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 743.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 696,
+   "nome": "CANDELA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 127.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 699,
+   "nome": "AVELLINO EST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 49.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 700,
+   "nome": "BENEVENTO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 68.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 702,
+   "nome": "GROTTAMINARDA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 81.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 703,
+   "nome": "VALLATA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 104.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 705,
+   "nome": "LACEDONIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 111.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 706,
+   "nome": "LACEDONIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 127.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 707,
+   "nome": "ALL. A1/A30",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 738.5
+    },
+    {
+     "c_ram": "A30",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 709,
+   "nome": "NOLA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A30",
+     "km": 18.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 710,
+   "nome": "ALL. A16/A30",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 15.9
+    },
+    {
+     "c_ram": "A30",
+     "km": 19.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 712,
+   "nome": "SARNO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A30",
+     "km": 36.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 713,
+   "nome": "NOCERA-PAGANI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A30",
+     "km": 40.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 714,
+   "nome": "CASTEL S.G.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A30",
+     "km": 44.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 715,
+   "nome": "SALERNO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A30",
+     "km": 49.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 716,
+   "nome": null,
+   "nomi_candidati": [
+    "A30/RACC. SA-AV",
+    "SV.MERC.S.SEVER"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A30",
+     "km": 55.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 717,
+   "nome": null,
+   "nomi_candidati": [
+    "CC TR5-TR6",
+    "CEPRANO",
+    "FROSINONE"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 633.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 719,
+   "nome": "PONTECORVO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 658.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 721,
+   "nome": "CASSINO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 669.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 722,
+   "nome": "ALL. A01/A16",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 753.1
+    },
+    {
+     "c_ram": "A16",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 769,
+   "nome": "SAN VITTORE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 679.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 770,
+   "nome": "CAIANELLO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 701.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 772,
+   "nome": "CAPUA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 720.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 781,
+   "nome": "CAPODIC./CASOR.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D02",
+     "km": 1.0
+    },
+    {
+     "c_ram": "R07",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 785,
+   "nome": "POMIGLIANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 7.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 787,
+   "nome": "BAIANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 26.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 788,
+   "nome": "AVELLINO OVEST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 41.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 995,
+   "nome": "ALL. A26/A26-4",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 103.4
+    },
+    {
+     "c_ram": "D36",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 998,
+   "nome": "VERCELLI EST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 116.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 999,
+   "nome": "GHEMME-ROMAG.S.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 145.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1002,
+   "nome": "VILLA LITERNO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 746.001
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1003,
+   "nome": "ACERRA-AFRAGOLA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 749.319
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1021,
+   "nome": "BOLOGNA B.PANIG",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 4.8
+    },
+    {
+     "c_ram": "R01",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1023,
+   "nome": "S.GIOV.IN PERS.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R01",
+     "km": 1.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1024,
+   "nome": "SV.3 RAMO VERDE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R01",
+     "km": 3.3
+    },
+    {
+     "c_ram": "T06",
+     "km": 4.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1027,
+   "nome": "ALL.A26/A4",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 128.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1029,
+   "nome": null,
+   "nomi_candidati": [
+    "ALL. A26 - A8 D",
+    "CASTELL. TICINO",
+    "CC TR1-TR2",
+    "SESTO CALENDE",
+    "VERGIATE - CASTELL. TICINO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D08",
+     "km": 17.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1066,
+   "nome": null,
+   "nomi_candidati": [
+    "CASTELL. TICINO",
+    "CASTELLETTO TICINO",
+    "CC TR1-TR2",
+    "SESTO CALENDE",
+    "VERGIATE - CASTELL. TICINO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D08",
+     "km": 13.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1073,
+   "nome": "SV. S.GIULIANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 2.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1074,
+   "nome": "GALLARATE OVEST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D08",
+     "km": 2.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1075,
+   "nome": "GALLARATE NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 31.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1076,
+   "nome": "CASTEL S.PIETRO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 38.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1082,
+   "nome": "TERMOLI MOLISE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 505.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1083,
+   "nome": "POGGIO IMP.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 507.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1113,
+   "nome": "SV.LAGO DI COMO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 41.18
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1114,
+   "nome": "FERRARA SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 33.7
+    },
+    {
+     "c_ram": "D23",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1115,
+   "nome": "SV. PORRETTANA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D23",
+     "km": 1.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1116,
+   "nome": null,
+   "nomi_candidati": [
+    "SV. ADRIATICA",
+    "SV. PORRETTANA"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D23",
+     "km": 6.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1118,
+   "nome": "MELEGNANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 7.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1121,
+   "nome": "TANG.MILANO EST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 143.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1122,
+   "nome": "CASERTA CENTRO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R08",
+     "km": 739.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1124,
+   "nome": "ALLAC. A1/CE S",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 739.6
+    },
+    {
+     "c_ram": "R08",
+     "km": 739.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1126,
+   "nome": "ALL. A11/FI N",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 3.8
+    },
+    {
+     "c_ram": "R11",
+     "km": 3.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1801,
+   "nome": "A01 N./CAPODIC.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 754.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1802,
+   "nome": "A01 S./RAMO A",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 754.8
+    },
+    {
+     "c_ram": "F01",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1803,
+   "nome": "RAMO D/CAPODIC.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D02",
+     "km": 2.4
+    },
+    {
+     "c_ram": "F04",
+     "km": 2.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1805,
+   "nome": "CAPODIC./SV.SP1",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R07",
+     "km": 1.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1808,
+   "nome": null,
+   "nomi_candidati": [
+    "SS16 ADRIATICA",
+    "SS309 DIR. RA"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D14",
+     "km": 29.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1855,
+   "nome": "ALL. A1/A21",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 73.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 1857,
+   "nome": "SV.MARCO POLO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D13",
+     "km": 3.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2027,
+   "nome": null,
+   "nomi_candidati": [
+    "A8 D - ARONA",
+    "ALL. A26",
+    "ALL. A26 - A8 D",
+    "BORGOMANERO",
+    "CASTELL. TICINO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 161.6
+    },
+    {
+     "c_ram": "D08",
+     "km": 23.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2032,
+   "nome": null,
+   "nomi_candidati": [
+    "A1-RACC.TG.EST",
+    "TG. EST-RACC.A1"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R06",
+     "km": 1.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2033,
+   "nome": "SV. S.DONATO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R05",
+     "km": 1.95
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2034,
+   "nome": "A1-RACC.TG.EST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 0.0
+    },
+    {
+     "c_ram": "R06",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2035,
+   "nome": "A1-P. CORVETTO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 1.2
+    },
+    {
+     "c_ram": "R05",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2041,
+   "nome": "SV. 8 FIERA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 16.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2042,
+   "nome": "SV. DI MEINA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A26",
+     "km": 170.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2043,
+   "nome": "SV.MERC.S.SEVER",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A30",
+     "km": 52.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2049,
+   "nome": "VAL VIBRATA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 319.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2050,
+   "nome": "NA CENTRO DIREZ",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 757.92
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2053,
+   "nome": "SV.1 NUOVA BAZ.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 1.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2067,
+   "nome": null,
+   "nomi_candidati": [
+    "RAMO D/CAPODIC.",
+    "SV.CAPODICHINO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "D02",
+     "km": 3.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2104,
+   "nome": "ORIGGIO OVEST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 12.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2113,
+   "nome": "ALL. A10/A6",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R24",
+     "km": 44.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2114,
+   "nome": "PONZANO R.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 516.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2115,
+   "nome": "GROTTAMMARE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 301.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2116,
+   "nome": "N. A10/A6 KM 44",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A10",
+     "km": 44.0
+    },
+    {
+     "c_ram": "R24",
+     "km": 44.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2118,
+   "nome": null,
+   "nomi_candidati": [
+    "CC T01/CDT A10",
+    "N. A10/A6 KM 44"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A10",
+     "km": 44.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2123,
+   "nome": "SV.PONTECHIASSO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 41.255
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2124,
+   "nome": "SV CHIASSO USC.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 41.37
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2125,
+   "nome": "SV. VIA COGNE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R20",
+     "km": 0.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2126,
+   "nome": "V.LE CERTOSA-A4",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R20",
+     "km": 0.0
+    },
+    {
+     "c_ram": "SC1",
+     "km": 0.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2127,
+   "nome": "A4-V.LE CERTOSA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 126.1
+    },
+    {
+     "c_ram": "R20",
+     "km": 0.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2128,
+   "nome": null,
+   "nomi_candidati": [
+    "MI-V.LE CERTOSA",
+    "V.LE CERTOSA-A4"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "SC1",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2132,
+   "nome": "RACC. SS. 516",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D13",
+     "km": 2.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2137,
+   "nome": "ALL.POASCO-SS9",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R05",
+     "km": 1.0
+    },
+    {
+     "c_ram": "R28",
+     "km": 1.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2138,
+   "nome": "ALL. P.CORVETTO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R05",
+     "km": 1.6
+    },
+    {
+     "c_ram": "R28",
+     "km": 1.95
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2139,
+   "nome": "SV.VIA EMILIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R28",
+     "km": 1.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2140,
+   "nome": "SV. DI POASCO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R28",
+     "km": 1.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2141,
+   "nome": "SV.V.EMILIA-ENI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R28",
+     "km": 1.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2142,
+   "nome": "ALL.A11/A12 LU",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 67.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2289,
+   "nome": "RAVENNA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D14",
+     "km": 8.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2410,
+   "nome": null,
+   "nomi_candidati": [
+    "CC T09/ANAS",
+    "UDINE NORD"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R34",
+     "km": 0.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2435,
+   "nome": "PALMA CAMPANIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A30",
+     "km": 30.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2445,
+   "nome": "FI SCANDICCI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 286.9
+    },
+    {
+     "c_ram": "R42",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2446,
+   "nome": null,
+   "nomi_candidati": [
+    "FI SCANDICCI",
+    "RAC.A1 FI-PI-LI"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R42",
+     "km": 0.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2456,
+   "nome": "SV.IDICE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 22.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2457,
+   "nome": "REGGIO EMILIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 137.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2458,
+   "nome": "BAGNACAVALLO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D14",
+     "km": 13.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2459,
+   "nome": "SASSO MARCONI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 209.8
+    },
+    {
+     "c_ram": "R43",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2460,
+   "nome": "S.P. 325",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R43",
+     "km": 0.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2461,
+   "nome": null,
+   "nomi_candidati": [
+    "S.P. 325",
+    "SV. SASSO M."
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R43",
+     "km": 2.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2462,
+   "nome": "TREZZO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 157.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2463,
+   "nome": "SV.8 BIS EUROPA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 16.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2467,
+   "nome": "BOLOGNA FIERA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 15.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2473,
+   "nome": "SV. 4 TRIUMVIR.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "T06",
+     "km": 9.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2489,
+   "nome": "BARBERINO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 261.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2493,
+   "nome": "ROVIGO S-VILLAM",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 63.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2494,
+   "nome": "LODI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 22.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2495,
+   "nome": "CASALPUSTERL.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 37.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2496,
+   "nome": "ALL. A1/A21 TO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R49",
+     "km": 56.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2498,
+   "nome": "N. A1/A21 KM 55",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 55.8
+    },
+    {
+     "c_ram": "R49",
+     "km": 55.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2499,
+   "nome": "N. A1/A21 KM 58",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 58.3
+    },
+    {
+     "c_ram": "R49",
+     "km": 58.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2500,
+   "nome": "ALL. A1/A21 BS",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R49",
+     "km": 57.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2501,
+   "nome": "PIACENZA SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R49",
+     "km": 58.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2560,
+   "nome": "CEPRANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 642.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2564,
+   "nome": "CANOSSA-CAMPEG",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 124.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2571,
+   "nome": "CAPANNORI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A11",
+     "km": 57.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2597,
+   "nome": "S.MARIA CAPUA V",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 729.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2621,
+   "nome": "ALL A4/A27",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 6.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2622,
+   "nome": "CASALE SUL SILE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 4.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2623,
+   "nome": "VENEZIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 5.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2628,
+   "nome": null,
+   "nomi_candidati": [
+    "CASERTA CENTRO",
+    "SV. CE CENTRO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R08",
+     "km": 739.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2662,
+   "nome": "SVINCOLO LUGO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D14",
+     "km": 10.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2668,
+   "nome": "FERENTINO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 618.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2699,
+   "nome": "CAST. DI PORTO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D18",
+     "km": 9.518
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2730,
+   "nome": "SENIGALLIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 194.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2732,
+   "nome": "INN. COMPL FI N",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 279.34
+    },
+    {
+     "c_ram": "R65",
+     "km": 279.34
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2733,
+   "nome": "BIVIO FI N/A11",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 280.28
+    },
+    {
+     "c_ram": "R65",
+     "km": 280.28
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2734,
+   "nome": "BIVIO FI NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R65",
+     "km": 280.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2736,
+   "nome": "PORTO S.ELPIDIO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 270.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2748,
+   "nome": "GUIDONIA-MONTEC",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 555.469
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2749,
+   "nome": "RAMO A/CAPODIC.",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D02",
+     "km": 0.7
+    },
+    {
+     "c_ram": "F01",
+     "km": 0.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2750,
+   "nome": "CAPODI./RAMO B",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D02",
+     "km": 0.8
+    },
+    {
+     "c_ram": "F02",
+     "km": 0.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2751,
+   "nome": "CAPODIC./RAMO C",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D02",
+     "km": 1.3
+    },
+    {
+     "c_ram": "F03",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2752,
+   "nome": "RAMO C/ALL. A01",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 755.9
+    },
+    {
+     "c_ram": "F03",
+     "km": 0.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2753,
+   "nome": "RAMO B/ALL.A01",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 754.9
+    },
+    {
+     "c_ram": "F02",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2754,
+   "nome": "ALL. A01/RAMO D",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 756.15
+    },
+    {
+     "c_ram": "F04",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2758,
+   "nome": null,
+   "nomi_candidati": [
+    "CC ASPI/SAT",
+    "SV. CIVITAVECC."
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A92",
+     "km": 65.302
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2761,
+   "nome": "SV LOMAZZO SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 23.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2762,
+   "nome": null,
+   "nomi_candidati": [
+    "SV. UBOLDO",
+    "SV.ORIGGIO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "SP3",
+     "km": 0.25
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2763,
+   "nome": null,
+   "nomi_candidati": [
+    "SV. UBOLDO",
+    "SV.ORIGGIO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "SP3",
+     "km": 0.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2764,
+   "nome": "SV. UBOLDO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 13.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2765,
+   "nome": "SV. ORIGGIO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 14.35
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2815,
+   "nome": "TUFINO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 23.528
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2821,
+   "nome": "VALLE RUBICONE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 110.069
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2830,
+   "nome": "MONTEMARCIANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 207.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2836,
+   "nome": "MOGLIANO VENETO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 3.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2838,
+   "nome": "ROT.PALAGIANELL",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 736.737
+    },
+    {
+     "c_ram": "R74",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2839,
+   "nome": null,
+   "nomi_candidati": [
+    "ROT.PALAGIANELL",
+    "SV.PALAGIANELLO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R74",
+     "km": 0.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2929,
+   "nome": "ALL.A8/A36",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 25.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2930,
+   "nome": "ALL.A9/A36",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 22.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2943,
+   "nome": "SV LAINATE-ARES",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 7.1
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2953,
+   "nome": null,
+   "nomi_candidati": [
+    "CC MI SERR/ASPI",
+    "SV BOLLATE"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A52",
+     "km": 18.73
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2954,
+   "nome": "SV BOLLATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A52",
+     "km": 19.25
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2955,
+   "nome": "SV BARANZATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A52",
+     "km": 21.15
+    },
+    {
+     "c_ram": "R52",
+     "km": 0.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2977,
+   "nome": "ALL.A9/A59 SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 32.45
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 2978,
+   "nome": "ALL.A9/A59 NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 33.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3021,
+   "nome": "CASCINA MERLATA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 0.3
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3034,
+   "nome": null,
+   "nomi_candidati": [
+    "AL.SS16/SENIGAL",
+    "ROTAT.SENIGAL"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "T20",
+     "km": 4.044
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3035,
+   "nome": null,
+   "nomi_candidati": [
+    "AL.SS16/SENIGAL",
+    "ROTAT.SENIGAL"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "T20",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3036,
+   "nome": "SV.FERRARA CENT",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D23",
+     "km": 0.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3039,
+   "nome": null,
+   "nomi_candidati": [
+    "CAPODIC./SV.SP1",
+    "SP527 CASORIA N"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R07",
+     "km": 1.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3041,
+   "nome": "RAMO E/RAMO D",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "F04",
+     "km": 1.0
+    },
+    {
+     "c_ram": "F06",
+     "km": 1.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3042,
+   "nome": "ALL.RAMO E/G",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "F06",
+     "km": 0.6
+    },
+    {
+     "c_ram": "F08",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3043,
+   "nome": "ALL.RAMO C/G",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "F03",
+     "km": 0.5
+    },
+    {
+     "c_ram": "F08",
+     "km": 0.2
+    },
+    {
+     "c_ram": "R07",
+     "km": 0.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3044,
+   "nome": "ALL.R07/RAMO E",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "F06",
+     "km": 0.4
+    },
+    {
+     "c_ram": "R07",
+     "km": 0.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3045,
+   "nome": "ALL.RAMO F/E",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "F06",
+     "km": 0.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3046,
+   "nome": "BIVIO R07/RAM F",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R07",
+     "km": 0.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3059,
+   "nome": "SV.COLOMBO PARK",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A09",
+     "km": 33.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3138,
+   "nome": "POMIGLIANO EST",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A16",
+     "km": 7.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 3869,
+   "nome": null,
+   "nomi_candidati": [
+    "CONEGLIANO V.",
+    "ROT.CONEGLIANO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R64",
+     "km": 0.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4006,
+   "nome": "LAINATE",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 8.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4010,
+   "nome": null,
+   "nomi_candidati": [
+    "CC ASPI-ANAS",
+    "SV. S.DONATO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "R05",
+     "km": 2.411
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4022,
+   "nome": "SV. TORR.VA RM",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "D19",
+     "km": 15.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4149,
+   "nome": "SV. SAN DONATO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "R28",
+     "km": 1.9
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4166,
+   "nome": null,
+   "nomi_candidati": [
+    "Bivio SS51/A27",
+    "SV. BELLUNO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 82.5
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4278,
+   "nome": "ALL.A52/R52",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A52",
+     "km": 20.3
+    },
+    {
+     "c_ram": "R52",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4280,
+   "nome": "ALL.R52/A52",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A52",
+     "km": 21.95
+    },
+    {
+     "c_ram": "R52",
+     "km": 1.65
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4281,
+   "nome": "MAZZO DI RHO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A52",
+     "km": 22.455
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4282,
+   "nome": "FIERA MILANO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A08",
+     "km": 2.2
+    },
+    {
+     "c_ram": "A52",
+     "km": 21.85
+    },
+    {
+     "c_ram": "R52",
+     "km": 0.85
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 4283,
+   "nome": null,
+   "nomi_candidati": [
+    "CC SATAP/ASPI 2",
+    "MAZZO DI RHO"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A52",
+     "km": 23.107
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70120,
+   "nome": "ALL.A4/A58",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 147.6
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70121,
+   "nome": "ALL.A1/A58",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 10.646
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70130,
+   "nome": "BADIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "VAR",
+     "km": 17.484
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70131,
+   "nome": "FIRENZUOLA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "VAR",
+     "km": 27.96
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70132,
+   "nome": "ALL.A1/VDV NORD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 220.4
+    },
+    {
+     "c_ram": "VAR",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70133,
+   "nome": "ALL.A1/VDV SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 255.45
+    },
+    {
+     "c_ram": "R79",
+     "km": 255.45
+    },
+    {
+     "c_ram": "VAR",
+     "km": 32.966
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70134,
+   "nome": "BIVIO A1/A1 INT",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 262.2
+    },
+    {
+     "c_ram": "R79",
+     "km": 262.2
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70201,
+   "nome": "VALSAMOGGIA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 184.789
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70202,
+   "nome": "FOGGIA ZONA IND",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A14",
+     "km": 564.959
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70203,
+   "nome": "VILLA COSTANZA",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 289.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70204,
+   "nome": "ALL.A13/PD SUD",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A13",
+     "km": 100.0
+    },
+    {
+     "c_ram": "D13",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70205,
+   "nome": "CASTEGNATO",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A04",
+     "km": 210.831
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70208,
+   "nome": "SASSO MARCONI N",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 199.89
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70260,
+   "nome": null,
+   "nomi_candidati": [
+    "ALLAC. A01/A03",
+    "NA CENTRO DIREZ"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 759.8
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70751,
+   "nome": "ALL. A27/SPV",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 25.719
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70772,
+   "nome": null,
+   "nomi_candidati": [
+    "C.C T9/A23 A.A.",
+    "UDINE NORD"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A23",
+     "km": 18.55
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70773,
+   "nome": "ALL.A27/A28",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A27",
+     "km": 41.215
+    },
+    {
+     "c_ram": "R64",
+     "km": 0.0
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 70815,
+   "nome": null,
+   "nomi_candidati": [
+    "DEIVA MARINA",
+    "SESTRI LEVANTE"
+   ],
+   "posizioni": [
+    {
+     "c_ram": "A12",
+     "km": 49.4
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 71033,
+   "nome": "ALL. A1/A24",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 561.7
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 72073,
+   "nome": "ALL. A1/A15",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A01",
+     "km": 101.693
+    }
+   ]
+  },
+  {
+   "c_unv_pnt": 72074,
+   "nome": "MADDALONI",
+   "nomi_candidati": null,
+   "posizioni": [
+    {
+     "c_ram": "A30",
+     "km": 4.1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,720 @@
+{
+ "generato_da": "chiudi-archi-osm.py",
+ "fonte": "OpenStreetMap via Overpass (ODbL)",
+ "parametri": {
+  "soglia_dispersione_km": 2.0,
+  "min_ancore": 3,
+  "max_dist_innesto_km": 0.5,
+  "max_dist_ancora_km": 2.0
+ },
+ "conteggi": {
+  "archi_accettati": 3,
+  "diagnostica": 15
+ },
+ "archi": [
+  {
+   "da": {
+    "ramo": "A04/A04",
+    "km": 402.02
+   },
+   "a": {
+    "ramo": "A27/A27",
+    "km": 6.3
+   },
+   "regione": "mestre",
+   "punto": [
+    45.58498,
+    12.29082
+   ],
+   "n_rampe": 17,
+   "dispersione": {
+    "A04/A04": 0.42,
+    "A27/A27": 0.51
+   },
+   "ancore": {
+    "A04/A04": [
+     {
+      "nome": "Preganziol",
+      "km_ufficiale": 400.1,
+      "distanza_in_rete": 2.1,
+      "km_stimato": 402.2
+     },
+     {
+      "nome": "Martellago-Scorze'",
+      "km_ufficiale": 389.391,
+      "distanza_in_rete": 12.77,
+      "km_stimato": 402.17
+     },
+     {
+      "nome": "Meolo - Roncade",
+      "km_ufficiale": 416.09,
+      "distanza_in_rete": 14.31,
+      "km_stimato": 401.78
+     },
+     {
+      "nome": "Spinea",
+      "km_ufficiale": 380.3,
+      "distanza_in_rete": 21.78,
+      "km_stimato": 402.08
+     },
+     {
+      "nome": "San Donà Di Piave",
+      "km_ufficiale": 424.6,
+      "distanza_in_rete": 22.73,
+      "km_stimato": 401.87
+     }
+    ],
+    "A27/A27": [
+     {
+      "nome": "Venezia",
+      "km_ufficiale": 5.0,
+      "distanza_in_rete": 1.38,
+      "km_stimato": 6.38
+     },
+     {
+      "nome": "Mogliano Veneto",
+      "km_ufficiale": 3.8,
+      "distanza_in_rete": 2.58,
+      "km_stimato": 6.38
+     },
+     {
+      "nome": "Treviso Sud",
+      "km_ufficiale": 13.4,
+      "distanza_in_rete": 7.16,
+      "km_stimato": 6.24
+     },
+     {
+      "nome": "Treviso Nord",
+      "km_ufficiale": 22.6,
+      "distanza_in_rete": 16.1,
+      "km_stimato": 6.5
+     },
+     {
+      "nome": "Vittorio Veneto Sud",
+      "km_ufficiale": 52.3,
+      "distanza_in_rete": 46.31,
+      "km_stimato": 5.99
+     }
+    ]
+   },
+   "da_fonte": "osm"
+  },
+  {
+   "da": {
+    "ramo": "A04/A04",
+    "km": 364.75
+   },
+   "a": {
+    "ramo": "A13/A13",
+    "km": 116.36
+   },
+   "regione": "padova",
+   "punto": [
+    45.42178,
+    11.95643
+   ],
+   "n_rampe": 4,
+   "dispersione": {
+    "A04/A04": 0.75,
+    "A13/A13": 0.63
+   },
+   "ancore": {
+    "A04/A04": [
+     {
+      "nome": "Padova Est",
+      "km_ufficiale": 363.6,
+      "distanza_in_rete": 1.66,
+      "km_stimato": 365.26
+     },
+     {
+      "nome": "Padova Ovest",
+      "km_ufficiale": 356.6,
+      "distanza_in_rete": 8.15,
+      "km_stimato": 364.75
+     },
+     {
+      "nome": "Spinea",
+      "km_ufficiale": 380.3,
+      "distanza_in_rete": 15.74,
+      "km_stimato": 364.56
+     },
+     {
+      "nome": "Grisignano",
+      "km_ufficiale": 343.6,
+      "distanza_in_rete": 20.91,
+      "km_stimato": 364.51
+     },
+     {
+      "nome": "Martellago-Scorze'",
+      "km_ufficiale": 389.391,
+      "distanza_in_rete": 24.74,
+      "km_stimato": 364.65
+     }
+    ],
+    "A13/A13": [
+     {
+      "nome": "Padova Industriale",
+      "km_ufficiale": 112.4,
+      "distanza_in_rete": 3.71,
+      "km_stimato": 116.11
+     },
+     {
+      "nome": "Terme Euganee",
+      "km_ufficiale": 95.0,
+      "distanza_in_rete": 21.36,
+      "km_stimato": 116.36
+     },
+     {
+      "nome": "Monselice",
+      "km_ufficiale": 88.6,
+      "distanza_in_rete": 28.14,
+      "km_stimato": 116.74
+     },
+     {
+      "nome": "Boara",
+      "km_ufficiale": 74.8,
+      "distanza_in_rete": 41.36,
+      "km_stimato": 116.16
+     },
+     {
+      "nome": "Rovigo",
+      "km_ufficiale": 70.4,
+      "distanza_in_rete": 46.04,
+      "km_stimato": 116.44
+     }
+    ]
+   },
+   "da_fonte": "osm"
+  },
+  {
+   "da": {
+    "ramo": "A08/A08",
+    "km": 10.62
+   },
+   "a": {
+    "ramo": "A09/A09",
+    "km": 11.03
+   },
+   "regione": "milano",
+   "punto": [
+    45.57657,
+    9.01012
+   ],
+   "n_rampe": 5,
+   "dispersione": {
+    "A08/A08": 0.61,
+    "A09/A09": 0.9
+   },
+   "ancore": {
+    "A08/A08": [
+     {
+      "nome": "Origgio Ovest",
+      "km_ufficiale": 12.0,
+      "distanza_in_rete": 1.41,
+      "km_stimato": 10.59
+     },
+     {
+      "nome": "Lainate",
+      "km_ufficiale": 8.2,
+      "distanza_in_rete": 2.14,
+      "km_stimato": 10.34
+     },
+     {
+      "nome": "Svincolo Di Lainate-Arese",
+      "km_ufficiale": 7.1,
+      "distanza_in_rete": 3.52,
+      "km_stimato": 10.62
+     },
+     {
+      "nome": "Milano Nord",
+      "km_ufficiale": 5.6,
+      "distanza_in_rete": 5.35,
+      "km_stimato": 10.95
+     },
+     {
+      "nome": "Legnano",
+      "km_ufficiale": 16.3,
+      "distanza_in_rete": 5.7,
+      "km_stimato": 10.6
+     }
+    ],
+    "A09/A09": [
+     {
+      "nome": "Origgio",
+      "km_ufficiale": 14.35,
+      "distanza_in_rete": 2.65,
+      "km_stimato": 11.7
+     },
+     {
+      "nome": "Uboldo",
+      "km_ufficiale": 13.9,
+      "distanza_in_rete": 3.08,
+      "km_stimato": 10.82
+     },
+     {
+      "nome": "Saronno",
+      "km_ufficiale": 15.7,
+      "distanza_in_rete": 4.75,
+      "km_stimato": 10.95
+     },
+     {
+      "nome": "Turate",
+      "km_ufficiale": 19.0,
+      "distanza_in_rete": 8.19,
+      "km_stimato": 10.81
+     },
+     {
+      "nome": "Lomazzo Nord",
+      "km_ufficiale": 25.4,
+      "distanza_in_rete": 14.53,
+      "km_stimato": 10.87
+     }
+    ]
+   },
+   "da_fonte": "osm"
+  }
+ ],
+ "diagnostica": [
+  {
+   "regione": "lucca",
+   "strada": "A12",
+   "punto": [
+    43.83293202972974,
+    10.475284944594597
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D12": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A92": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 12.18
+    },
+    "R59": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "R69": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A12": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 12.18
+    }
+   }
+  },
+  {
+   "regione": "lucca",
+   "strada": "A12",
+   "punto": [
+    43.83694789208633,
+    10.46821923453238
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D12": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A92": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 12.02
+    },
+    "R59": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "R69": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A12": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 12.02
+    }
+   }
+  },
+  {
+   "regione": "lucca",
+   "strada": "A12",
+   "punto": [
+    43.8371951618421,
+    10.467717544078944
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D12": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A92": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 12.01
+    },
+    "R59": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "R69": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A12": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 12.01
+    }
+   }
+  },
+  {
+   "regione": "lucca",
+   "strada": "A11",
+   "punto": [
+    43.85363013333333,
+    10.410345166666666
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D11": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 2
+    },
+    "A11": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 2.89
+    }
+   }
+  },
+  {
+   "regione": "lucca",
+   "strada": "A12",
+   "punto": [
+    43.85363013333333,
+    10.410345166666666
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D12": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A92": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 8.98
+    },
+    "R59": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "R69": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A12": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 8.98
+    }
+   }
+  },
+  {
+   "regione": "lucca",
+   "strada": "A12",
+   "punto": [
+    43.833051678124995,
+    10.474655353124996
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D12": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A92": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 12.15
+    },
+    "R59": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "R69": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A12": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 12.15
+    }
+   }
+  },
+  {
+   "regione": "lucca",
+   "strada": "A11",
+   "punto": [
+    43.85380682,
+    10.406039920000001
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D11": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 2
+    },
+    "A11": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 3.02
+    }
+   }
+  },
+  {
+   "regione": "lucca",
+   "strada": "A12",
+   "punto": [
+    43.85380682,
+    10.406039920000001
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D12": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A92": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 8.69
+    },
+    "R59": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "R69": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A12": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 8.69
+    }
+   }
+  },
+  {
+   "regione": "milano",
+   "strada": "A04",
+   "punto": [
+    45.51689286562501,
+    9.120344375
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "R10": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "R03": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 0
+    },
+    "R20": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A04": {
+     "esito": "scartato_dal_cancello",
+     "km": 125.99,
+     "dispersione": 2.83,
+     "n_ancore": 5,
+     "ancore": [
+      {
+       "nome": "allacciamento A4-A8",
+       "km_ufficiale": 125.6,
+       "distanza_in_rete": 0.03,
+       "km_stimato": 125.63
+      },
+      {
+       "nome": "Cormano",
+       "km_ufficiale": 129.8,
+       "distanza_in_rete": 3.97,
+       "km_stimato": 125.83
+      },
+      {
+       "nome": "Milano Ghisolfa",
+       "km_ufficiale": 120.9,
+       "distanza_in_rete": 4.25,
+       "km_stimato": 125.15
+      },
+      {
+       "nome": "Rho",
+       "km_ufficiale": 118.4,
+       "distanza_in_rete": 6.95,
+       "km_stimato": 125.35
+      },
+      {
+       "nome": "Milano Est",
+       "km_ufficiale": 138.2,
+       "distanza_in_rete": 10.21,
+       "km_stimato": 127.99
+      }
+     ]
+    }
+   }
+  },
+  {
+   "regione": "milano",
+   "strada": "A04",
+   "punto": [
+    45.516319429310364,
+    9.120998532758621
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "R10": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "R03": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 0
+    },
+    "R20": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A04": {
+     "esito": "scartato_dal_cancello",
+     "km": 126.02,
+     "dispersione": 2.83,
+     "n_ancore": 5,
+     "ancore": [
+      {
+       "nome": "allacciamento A4-A8",
+       "km_ufficiale": 125.6,
+       "distanza_in_rete": 0.06,
+       "km_stimato": 125.66
+      },
+      {
+       "nome": "Cormano",
+       "km_ufficiale": 129.8,
+       "distanza_in_rete": 3.94,
+       "km_stimato": 125.86
+      },
+      {
+       "nome": "Milano Ghisolfa",
+       "km_ufficiale": 120.9,
+       "distanza_in_rete": 4.28,
+       "km_stimato": 125.18
+      },
+      {
+       "nome": "Rho",
+       "km_ufficiale": 118.4,
+       "distanza_in_rete": 6.98,
+       "km_stimato": 125.38
+      },
+      {
+       "nome": "Milano Est",
+       "km_ufficiale": 138.2,
+       "distanza_in_rete": 10.18,
+       "km_stimato": 128.02
+      }
+     ]
+    }
+   }
+  },
+  {
+   "regione": "napoli",
+   "strada": "A01",
+   "punto": [
+    40.909565017647076,
+    14.32103338823529
+   ],
+   "esito": "rami_ambigui",
+   "rami": {
+    "A01": 0.71,
+    "VAR": 1.11
+   }
+  },
+  {
+   "regione": "napoli",
+   "strada": "A01",
+   "punto": [
+    40.90893387777777,
+    14.321047601851854
+   ],
+   "esito": "rami_ambigui",
+   "rami": {
+    "A01": 0.71,
+    "VAR": 1.11
+   }
+  },
+  {
+   "regione": "viareggio",
+   "strada": "A11",
+   "punto": [
+    43.89045695316317,
+    10.262369176026633
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D11": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 2
+    },
+    "A11": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 12.86
+    }
+   }
+  },
+  {
+   "regione": "viareggio",
+   "strada": "A11",
+   "punto": [
+    43.878978729999986,
+    10.332840414705878
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D11": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 2
+    },
+    "A11": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 8.66
+    }
+   }
+  },
+  {
+   "regione": "viareggio",
+   "strada": "A12",
+   "punto": [
+    43.878978729999986,
+    10.332840414705878
+   ],
+   "esito": "nessun_ramo_passa",
+   "prove": {
+    "D12": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A92": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 4.64
+    },
+    "R59": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "R69": {
+     "esito": "poche_ancore_note",
+     "n_ancore": 1
+    },
+    "A12": {
+     "esito": "innesto_lontano_dal_tronco",
+     "km_dal_tronco": 4.64
+    }
+   }
+  }
+ ]
+}

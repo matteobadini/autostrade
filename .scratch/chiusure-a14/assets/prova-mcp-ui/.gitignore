@@ -1,0 +1,6 @@
+node_modules/
+card.html
+card-min.html
+esito.jsonl
+server.log
+ngrok.log
