@@ -68,8 +68,9 @@ Da osservare, in una chat nuova, con una domanda italiana normale sulla tratta a
 - [ ] **il rifiuto si presenta come errore del tool, non come «Failed to load the MCP app»** — le tre
       caselle sopra guardano la prosa del modello, questa guarda *cosa vede l'utente*: il
       [25](https://github.com/matteobadini/autostrade/issues/25) ha osservato l'host attribuire a un guasto della card un
-      rifiuto legittimo, e non è correggibile dal server (l'associazione tool→app è per tool, non per
-      risultato).
+      rifiuto legittimo. Nel protocollo l'associazione tool→app è **per tool**, non per risultato, e non
+      esiste un «per questo risultato non aprire l'app»: se la casella resta rossa, la decisione non è un
+      bug del servizio ma un limite dell'host, e la casella è l'unico posto da cui lo si sa.
 
 **Coda dello stesso giro, senza aprire una chat nuova** — il «non richiamare il tool» del
 [17](https://github.com/matteobadini/autostrade/issues/17), dove il caso temuto non è il retry identico ma quello **con

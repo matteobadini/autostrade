@@ -1,14 +1,20 @@
 // Gruppo 2: attraverso il tool, su Miniflare, SOLO le forme protocollari che
-// su core/ non esisterebbero — la busta del rifiuto, l'associazione tool→app e
-// il 404 di /.well-known. Le risposte del transport escono in SSE
+// su core/ non esisterebbero. Le risposte del transport escono in SSE
 // (`event: message\ndata: …`), non in JSON nudo.
+//
+// ADR-0010 le enumera tre — errore MCP senza payload, adiacenza ignota, 404 su
+// /.well-known. La 25 ne aggiunge una QUARTA, e il conflitto sta scritto qui
+// invece di essere corretto in silenzio: l'associazione tool→app vive in
+// `tools/list`, esiste solo sul filo, e la 25 è esattamente una domanda su di
+// essa. I cinque rifiuti restano dove costano poco (test/rifiuto.test.ts, sul
+// guscio): qui ne passano due, quanto basta a provare che l'SDK non tocca la
+// busta fra il guscio e il filo.
 
-import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import { afterAll, beforeAll, expect, it } from "vitest";
 import { createTestHarness, type TestHarness } from "wrangler";
 
 let sana: TestHarness;
 let stantia: TestHarness;
-let muta: TestHarness;
 
 beforeAll(async () => {
 	sana = createTestHarness({
@@ -17,14 +23,11 @@ beforeAll(async () => {
 	stantia = createTestHarness({
 		workers: [{ configPath: "./test/workers/stantia/wrangler.jsonc" }],
 	});
-	muta = createTestHarness({
-		workers: [{ configPath: "./test/workers/muta/wrangler.jsonc" }],
-	});
-	await Promise.all([sana.listen(), stantia.listen(), muta.listen()]);
+	await Promise.all([sana.listen(), stantia.listen()]);
 }, 60_000);
 
 afterAll(async () => {
-	await Promise.all([sana?.close(), stantia?.close(), muta?.close()]);
+	await Promise.all([sana?.close(), stantia?.close()]);
 });
 
 async function invia(
@@ -75,46 +78,29 @@ it("adiacenza ignota: stesso errore, codice proprio, i due caselli nel messaggio
 	expect(testo).toContain("Riprovare non aiuta.");
 }, 30_000);
 
-// La 25: quello che l'utente vede su un rifiuto dipende da come l'host legge
-// la busta, e la busta è questa. Tutti e cinque i rifiuti, non solo i due che
-// avevano già un test sopra.
-describe("tutti e cinque i rifiuti escono come errore del tool", () => {
-	const CASI: [string, () => TestHarness, Record<string, string>][] = [
-		["fonte_non_leggibile", () => muta, {}],
-		["lettura_non_credibile", () => stantia, {}],
-		["adiacenza_ignota", () => sana, { da: "Rosignano", a: "Cesena Nord" }],
-		["casello_non_risolto", () => sana, { da: "Bologna", a: "Milano" }],
-		["intervallo_non_valido", () => sana, { da_quando: "domani sera" }],
-	];
+// La quarta forma, ed è la 25: dove sta l'URI della card decide cosa vede
+// l'utente su un rifiuto. Sta sulla DEFINIZIONE del tool — e quindi vale per
+// ogni esito, compreso un `isError`, che è la ragione del riquadro rosso. Il
+// test inchioda la posizione: il giorno in cui il protocollo avesse un
+// override per risultato (ext-apps#191), questo rosso indica dove metterlo.
+it("l'URI della card sta sulla definizione del tool, non sul risultato", async () => {
+	const lista = await invia(sana, "tools/list", {});
+	const tool = lista.result.tools[0];
+	expect(tool.name).toBe("chiusure_sul_percorso");
+	// Le due chiavi che `registerAppTool` normalizza sulla definizione.
+	expect(tool._meta.ui.resourceUri).toBe("ui://a14/card.html");
+	expect(tool._meta["ui/resourceUri"]).toBe("ui://a14/card.html");
 
-	for (const [codice, harness, argomenti] of CASI)
-		it(`${codice}: isError nel result, prosa nel testo, nessun payload`, async () => {
-			const busta = await chiama(harness(), argomenti);
-			// Un result con isError, non un error JSON-RPC: la prosa deve
-			// arrivare al modello, e un errore di protocollo no.
-			expect(busta.error).toBeUndefined();
-			expect(busta.result.isError).toBe(true);
-			expect(busta.result.content[0].text).toContain(`[${codice}]`);
-			expect(busta.result.structuredContent).toBeUndefined();
-			// E nessun URI di card sul risultato: se un giorno il protocollo
-			// avrà un override per risultato, è qui che va acceso.
-			expect(JSON.stringify(busta.result)).not.toContain("ui://");
-		}, 30_000);
-
-	it("l'URI della card sta sulla definizione del tool, non sul risultato", async () => {
-		const lista = await invia(sana, "tools/list", {});
-		const tool = lista.result.tools[0];
-		expect(tool.name).toBe("chiusure_sul_percorso");
-		// Le due chiavi che `registerAppTool` normalizza: è l'associazione
-		// tool→app, e vale per OGNI esito di questo tool — compreso un rifiuto.
-		expect(tool._meta.ui.resourceUri).toBe("ui://a14/card.html");
-		expect(tool._meta["ui/resourceUri"]).toBe("ui://a14/card.html");
-
-		const busta = await chiama(sana, { da: "Bologna", a: "Cesena Nord" });
-		expect(busta.result.isError).toBeUndefined();
-		expect(JSON.stringify(busta.result)).not.toContain("ui://");
-	}, 30_000);
-});
+	// Nessuno dei due esiti porta l'URI nel risultato: né il rifiuto — ed è
+	// ciò che serviva — né il successo, che lo eredita dalla definizione.
+	const felice = await chiama(sana, { da: "Bologna", a: "Cesena Nord" });
+	expect(felice.result.isError).toBeUndefined();
+	expect(JSON.stringify(felice.result)).not.toContain("ui://");
+	const rifiuto = await chiama(sana, { da: "Bologna", a: "Milano" });
+	expect(rifiuto.result.isError).toBe(true);
+	expect(rifiuto.result.content[0].text).toContain("[casello_non_risolto]");
+	expect(JSON.stringify(rifiuto.result)).not.toContain("ui://");
+}, 30_000);
 
 it("/.well-known risponde 404 pulito", async () => {
 	const risposta = await sana.fetch(

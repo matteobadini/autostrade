@@ -10,7 +10,7 @@ import { TABELLA } from "../src/core/dati/tabella.js";
 import type { Parametri, Rifiuto } from "../src/core/servizio.js";
 import { rispondi } from "../src/core/servizio.js";
 import type { Lettore } from "../src/core/tipi.js";
-import { bustaDelTool } from "../src/guscio.js";
+import { risultatoDelTool } from "../src/guscio.js";
 import { prosaRifiuto } from "../src/mcp/errori.js";
 import {
 	ADESSO,
@@ -71,7 +71,7 @@ describe("il rifiuto è un risultato del tool, non un'eccezione", () => {
 			if (esito.tipo !== "rifiuto") throw new Error("atteso un rifiuto");
 			expect(esito.rifiuto.codice).toBe(caso.codice);
 
-			const busta = bustaDelTool(esito);
+			const busta = risultatoDelTool(esito);
 			expect(busta.isError).toBe(true);
 			expect(busta.content).toEqual([
 				{ type: "text", text: prosaRifiuto(esito.rifiuto) },
@@ -85,7 +85,9 @@ describe("il rifiuto è un risultato del tool, non un'eccezione", () => {
 describe("l'URI della card non viaggia sul risultato", () => {
 	it("il rifiuto non porta `_meta`", async () => {
 		for (const caso of CASI) {
-			const busta = bustaDelTool(await esitoDi(caso.lettore, caso.argomenti));
+			const busta = risultatoDelTool(
+				await esitoDi(caso.lettore, caso.argomenti),
+			);
 			expect(busta._meta).toBeUndefined();
 			expect(JSON.stringify(busta)).not.toContain("ui://");
 		}
@@ -98,7 +100,7 @@ describe("l'URI della card non viaggia sul risultato", () => {
 	it("il successo non porta `_meta`, e porta l'involucro come testo", async () => {
 		const esito = await esitoDi(lettoreDi(CORPO_PREVISIONI), TRATTA_SANA);
 		if (esito.tipo !== "risposta") throw new Error("attesa una risposta");
-		const busta = bustaDelTool(esito);
+		const busta = risultatoDelTool(esito);
 		expect(busta.isError).toBeUndefined();
 		expect(busta._meta).toBeUndefined();
 		const contenuto = busta.content?.[0];

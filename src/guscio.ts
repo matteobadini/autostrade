@@ -23,19 +23,21 @@ import { CARD_HTML } from "./ui/card.generated.js";
 
 const URI_CARD = "ui://a14/card.html";
 
-/** L'esito di core/ diventa la busta del tool, ed è l'unico posto dove la
- *  forma della busta si decide.
+/** L'esito di core/ diventa il risultato del tool, ed è l'unico posto dove la
+ *  forma del risultato si decide.
  *
- *  Il rifiuto è un **risultato** con `isError: true`, non un'eccezione: la
- *  busta è quella che l'SDK costruirebbe comunque da un `throw`, ma
- *  costruirla qui la rende osservabile a un test e toglie di mezzo la
- *  dipendenza da come l'SDK impacchetta gli errori. Nessun payload accanto
- *  al dubbio (ADR-0005): mai `occorrenze: []` con un campo di stato.
+ *  Il rifiuto è un **risultato** con `isError: true`, non un'eccezione. Sul
+ *  filo non cambia nulla — l'SDK impacchetta un `throw` in `{ isError: true,
+ *  content: [error.message] }`, verbatim e senza prefisso — ma costruirlo qui
+ *  lo rende osservabile a un test, ed è ciò che permette di asserire la prosa
+ *  esatta di tutti e cinque i rifiuti senza passare da un transport. Nessun
+ *  payload accanto al dubbio (ADR-0005): mai `occorrenze: []` con un campo di
+ *  stato.
  *
  *  Il risultato non porta `_meta`: l'URI della card sta sulla definizione
  *  del tool, e per il protocollo un `_meta` sul risultato è passthrough
  *  opaco verso la view — non un'associazione. Vedi il commento sotto. */
-export function bustaDelTool(esito: Esito): CallToolResult {
+export function risultatoDelTool(esito: Esito): CallToolResult {
 	const testo = (t: string) => [{ type: "text" as const, text: t }];
 	return esito.tipo === "rifiuto"
 		? { isError: true, content: testo(prosaRifiuto(esito.rifiuto)) }
@@ -78,7 +80,7 @@ export function creaServer(lettore: Lettore): McpServer {
 	// (ext-apps#694, ext-apps#191); le vie d'uscita note sono tutte vietate
 	// qui: sdoppiare il tool, o `isError: false` con lo stato nel payload
 	// (ADR-0005). Se ext-apps#191 introduce l'override per risultato, il posto
-	// dove metterlo è `bustaDelTool`.
+	// dove metterlo è `risultatoDelTool`.
 	registerAppTool(
 		server,
 		"chiusure_sul_percorso",
@@ -99,7 +101,7 @@ export function creaServer(lettore: Lettore): McpServer {
 			// Le soglie sono congetture: i tre valori osservati si registrano a
 			// ogni invocazione, e dopo una stagione si correggono con dati.
 			console.log(JSON.stringify({ sentinelle: risposta.sentinelle }));
-			return bustaDelTool(risposta.esito);
+			return risultatoDelTool(risposta.esito);
 		},
 	);
 
