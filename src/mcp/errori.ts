@@ -7,7 +7,21 @@
 import type { VerdettoSentinella } from "../core/sentinelle.js";
 import type { Rifiuto } from "../core/servizio.js";
 
-const NON_RIPROVARE = "Riprovare non aiuta.";
+export const NON_RIPROVARE = "Riprovare non aiuta.";
+
+/** Le due famiglie di rifiuto, dichiarate una volta sola: `ritentare_non_aiuta`
+ *  sono quelli la cui prosa porta la riga qui sopra, `da_input` quelli che
+ *  nascono da un valore passato dal modello e su cui un secondo tentativo può
+ *  cambiare l'esito. La descrizione del tool istruisce il modello per famiglia
+ *  (issue 26), e il `satisfies` fa fallire il typecheck se il tipo `Rifiuto`
+ *  cresce senza che la famiglia venga scelta. */
+export const FAMIGLIA_RIFIUTO = {
+	fonte_non_leggibile: "ritentare_non_aiuta",
+	lettura_non_credibile: "ritentare_non_aiuta",
+	adiacenza_ignota: "ritentare_non_aiuta",
+	casello_non_risolto: "da_input",
+	intervallo_non_valido: "da_input",
+} satisfies Record<Rifiuto["codice"], "ritentare_non_aiuta" | "da_input">;
 
 function descriviSentinella(v: VerdettoSentinella): string {
 	switch (v.sentinella) {

@@ -7,7 +7,11 @@ conserva le tre frasi portanti.
 
 ## 1. `description` del tool `chiusure_sul_percorso`
 
-`title`: `Chiusure sul percorso` — 2 428 caratteri, 21 nel nome.
+`title`: `Chiusure sul percorso` — 3 111 caratteri, 21 nel nome.
+
+Il blocco `SE IL SERVIZIO RIFIUTA` è stato rifatto risolvendo
+[la 26](https://github.com/matteobadini/autostrade/issues/26): enumerava tre rifiuti su cinque, e il
+divieto di richiamo contraddiceva ciò che la prosa di `casello_non_risolto` prescrive. Vedi §5.
 
 ```
 Dice se un viaggio in autostrada sulla rete di Autostrade per l'Italia (ASPI) è
@@ -27,15 +31,24 @@ da, a — caselli di partenza e di arrivo, NON intercambiabili: il senso di marc
   risposta dirà quale resta utilizzabile.
 da_quando, a_quando — ISO-8601. Omessi, valgono "da adesso a fine orizzonte".
 
-SE IL SERVIZIO RIFIUTA. Tre motivi distinti: non riesce a leggere ASPI, la
-lettura non è credibile, non sa collegare i due caselli in un percorso. In tutti
-tre torna un errore e NESSUN dato.
+SE IL SERVIZIO RIFIUTA. Cinque motivi distinti, in due famiglie. In tutti torna
+un errore e NESSUN dato, e il codice fra parentesi quadre apre il messaggio.
 Riferisci il rifiuto e il suo motivo. Non rispondere nel merito, non ripiegare
 su ciò che sai, non dedurre nulla dai nomi dei caselli.
-Non richiamare il tool: con gli stessi parametri l'esito non cambia, con
-parametri diversi sarebbe un altro viaggio e non quello chiesto.
 Un rifiuto NON è "nessuna chiusura": "nessuna chiusura" è un risultato, e arriva
 senza errore.
+RITENTARE NON AIUTA — `fonte_non_leggibile` (non riesce a leggere ASPI),
+`lettura_non_credibile` (la lettura non è credibile), `adiacenza_ignota` (non sa
+collegare i due caselli in un percorso). Il messaggio lo dice: "Riprovare non
+aiuta".
+Non richiamare il tool: con gli stessi parametri l'esito non cambia, con
+parametri diversi sarebbe un altro viaggio e non quello chiesto.
+VIENE DA CIÒ CHE HAI PASSATO — `casello_non_risolto` (il nome non è un casello,
+o ne indica più di uno), `intervallo_non_valido` (una delle due date non è un
+ISO-8601 valido). Qui, e solo qui, un secondo tentativo è lecito, cambiando il
+solo valore rifiutato: quello che l'utente ha confermato, o il candidato che il
+messaggio nomina esatto. Mai per somiglianza, mai scegliendo un casello al posto
+dell'utente, mai cambiando il viaggio: senza un valore così, chiedi all'utente.
 
 COME COMPORRE LA RISPOSTA. Rispondi in italiano.
 Verdetto in testa, dettaglio sotto, orizzonte in fondo: chi legge solo la prima
@@ -145,6 +158,22 @@ che il modello deve capire **prima** di chiamare, per scegliere il parametro.
   nessuna chiusura» **oltre** alla frase inversa già in bozza: non sono la stessa cosa detta due
   volte — quella protegge dal falso allarme, questa dal rifiuto raccontato come buona notizia, che è
   la direzione che manda l'utente in autostrada.
+- **I rifiuti si dividono in due famiglie, e i codici macchina si nominano.** Correzione della
+  [26](https://github.com/matteobadini/autostrade/issues/26). Enumerare «tre motivi» quando i rifiuti
+  sono cinque lasciava fuori proprio i due che **vengono dall'input** — casello non risolto,
+  intervallo non valido — cioè i soli in cui un secondo tentativo *può* cambiare l'esito; e il divieto
+  assoluto di richiamo contraddiceva la prosa di `casello_non_risolto`, che istruisce a richiamare col
+  nome esatto. Il divieto resta **verbatim** dov'è motivato, sui tre rifiuti su cui ritentare non
+  aiuta; per gli altri due il richiamo è autorizzato ma circoscritto a un valore **confermato
+  dall'utente o nominato come candidato esatto**, con «mai per somiglianza» esplicito, perché
+  l'autorizzazione non diventi licenza di scegliere il casello al posto dell'utente. Il discriminante
+  non è ricopiato a mano: è la riga «Riprovare non aiuta» che `prosaRifiuto` mette sui rifiuti della
+  prima famiglia, esposta come `FAMIGLIA_RIFIUTO` (`satisfies Record<Rifiuto["codice"], …>`, quindi
+  un rifiuto nuovo non compila senza scegliere la famiglia) e verificata da `test/descrizione.test.ts`
+  contro entrambe le superfici. I codici compaiono ora **letterali** nella descrizione: sono la stessa
+  stringa che apre il messaggio d'errore fra parentesi quadre ([11](https://github.com/matteobadini/autostrade/issues/11)),
+  quindi il modello che legge il rifiuto ritrova nella descrizione l'istruzione che gli spetta senza
+  doverla dedurre dalla parafrasi.
 - **Il divieto di avverbi porta gli esempi** («sembra», «direi», «dovrebbe»): un divieto astratto su
   una categoria grammaticale è più facile da aggirare in buona fede di tre parole vietate per nome.
 - **Il divieto di avverbi è legato al solo caso vuoto**, dove il
@@ -158,11 +187,13 @@ che il modello deve capire **prima** di chiamare, per scegliere il parametro.
 
 ## 6. La lunghezza: verificata contro i tetti reali
 
-**2 428 caratteri, ~410 parole.** L'unico tetto **duro documentato** su una `description` è
+**3 111 caratteri, ~480 parole** (2 428 alla stesura del [17](https://github.com/matteobadini/autostrade/issues/17);
++683 con le due famiglie di rifiuto della [26](https://github.com/matteobadini/autostrade/issues/26)).
+L'unico tetto **duro documentato** su una `description` è
 **10 004 caratteri**, oltre cui il client tronca con un warning — ed è specifico di Amazon Q CLI /
 AWS RTS, non del protocollo
 ([notion-mcp-server #145](https://github.com/makenotion/notion-mcp-server/issues/145)). Siamo al
-**24 %**. Il protocollo MCP non fissa limiti; le
+**31 %**. Il protocollo MCP non fissa limiti; le
 [design guidelines AWS](https://raw.githubusercontent.com/awslabs/mcp/main/DESIGN_GUIDELINES.md) sono
 esplicite solo sul **nome** (64 caratteri, ne usiamo 21).
 
@@ -174,7 +205,7 @@ I tetti che *esistono* stanno a valle e sui **risultati**, non sulle descrizioni
 su Claude Desktop, 25 000 token in Claude Code — stessa distinzione che il
 [10](https://github.com/matteobadini/autostrade/issues/10) aveva fissato misurando la resource `ui://`.
 
-Quindi nessun limite duro è violato, e **il taglio è stato un riordino, non un'amputazione**:
+Quindi nessun limite duro è violato, e **il taglio del 17 è stato un riordino, non un'amputazione**:
 2 645 → 2 428 caratteri (−8 %) front-loading l'«USALO» e asciugando parametri e condizionali. Non è
 stato tagliato nulla del blocco sui rifiuti né della citazione verbatim. La «tassa di token» delle
 descrizioni è un argomento contro server con trenta tool; qui **il tool è uno**, e tagliare
