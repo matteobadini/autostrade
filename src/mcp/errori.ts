@@ -9,19 +9,27 @@ import type { Rifiuto } from "../core/servizio.js";
 
 export const NON_RIPROVARE = "Riprovare non aiuta.";
 
-/** Le due famiglie di rifiuto, dichiarate una volta sola: `ritentare_non_aiuta`
- *  sono quelli la cui prosa porta la riga qui sopra, `da_input` quelli che
- *  nascono da un valore passato dal modello e su cui un secondo tentativo può
- *  cambiare l'esito. La descrizione del tool istruisce il modello per famiglia
- *  (issue 26), e il `satisfies` fa fallire il typecheck se il tipo `Rifiuto`
- *  cresce senza che la famiglia venga scelta. */
+export type Famiglia = "ritentare_non_aiuta" | "da_input";
+
+/** Le due famiglie di rifiuto, dichiarate qui perché la descrizione del tool
+ *  istruisca il modello per famiglia (issue 26): `ritentare_non_aiuta` sono i
+ *  rifiuti la cui prosa porta la riga qui sopra, `da_input` quelli che nascono
+ *  da un valore passato dal modello e su cui un secondo tentativo può cambiare
+ *  l'esito.
+ *
+ *  È una trascrizione, non una derivazione: `prosaRifiuto` resta la fonte di
+ *  verità e questa tabella la ricopia, perché servirla al modello richiede la
+ *  famiglia *prima* che un rifiuto esista. Due presidi la tengono onesta — il
+ *  `satisfies` fa fallire il typecheck se il tipo `Rifiuto` cresce senza che la
+ *  famiglia venga scelta, e `test/descrizione.test.ts` confronta ogni voce con
+ *  la prosa vera, quindi una voce sbagliata è rossa. */
 export const FAMIGLIA_RIFIUTO = {
 	fonte_non_leggibile: "ritentare_non_aiuta",
 	lettura_non_credibile: "ritentare_non_aiuta",
 	adiacenza_ignota: "ritentare_non_aiuta",
 	casello_non_risolto: "da_input",
 	intervallo_non_valido: "da_input",
-} satisfies Record<Rifiuto["codice"], "ritentare_non_aiuta" | "da_input">;
+} satisfies Record<Rifiuto["codice"], Famiglia>;
 
 function descriviSentinella(v: VerdettoSentinella): string {
 	switch (v.sentinella) {

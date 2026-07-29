@@ -23,6 +23,8 @@ const BLOCCO_RIFIUTI = DESCRIZIONE_TOOL.slice(
 	DESCRIZIONE_TOOL.indexOf(INIZIO_PROSA),
 );
 
+// Se i due marcatori invertissero l'ordine la fetta sarebbe vuota e ogni
+// `toContain` qui sotto passerebbe per il motivo sbagliato.
 const CODICI = Object.keys(FAMIGLIA_RIFIUTO) as Rifiuto["codice"][];
 
 /** Un esemplare per variante: il `satisfies` rende rosso il giorno in cui il
@@ -63,6 +65,11 @@ const ESEMPLARI = {
 } satisfies Record<Rifiuto["codice"], Rifiuto>;
 
 describe("il blocco dei rifiuti nomina i rifiuti che esistono", () => {
+	it("il blocco esiste: i due marcatori tagliano nell'ordine giusto", () => {
+		expect(BLOCCO_RIFIUTI.startsWith(INIZIO_RIFIUTI)).toBe(true);
+		expect(BLOCCO_RIFIUTI.length).toBeGreaterThan(INIZIO_RIFIUTI.length);
+	});
+
 	it.each(CODICI)("«%s» è nominato nella descrizione", (codice) => {
 		expect(BLOCCO_RIFIUTI).toContain(codice);
 	});
@@ -113,6 +120,22 @@ describe("le due famiglie, e il divieto che non si annacqua", () => {
 				FAMIGLIA_RIFIUTO[codice] === "ritentare_non_aiuta",
 			);
 		}
+	});
+
+	// La descrizione cita due cose del messaggio d'errore: la riga che segna la
+	// prima famiglia e il codice fra parentesi quadre in testa. Sono citazioni,
+	// quindi si verificano contro il messaggio vero, non contro sé stesse.
+	it("la riga citata nella descrizione è quella che la prosa scrive", () => {
+		expect(BLOCCO_RIFIUTI.replace(/\n/g, " ")).toContain(
+			NON_RIPROVARE.replace(/\.$/, ""),
+		);
+	});
+
+	it("il codice fra parentesi quadre apre davvero il messaggio", () => {
+		for (const codice of CODICI)
+			expect(prosaRifiuto(ESEMPLARI[codice]).startsWith(`[${codice}]`)).toBe(
+				true,
+			);
 	});
 });
 

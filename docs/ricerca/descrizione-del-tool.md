@@ -7,7 +7,7 @@ conserva le tre frasi portanti.
 
 ## 1. `description` del tool `chiusure_sul_percorso`
 
-`title`: `Chiusure sul percorso` — 3 111 caratteri, 21 nel nome.
+`title`: `Chiusure sul percorso` — 3 139 caratteri, 21 nel nome.
 
 Il blocco `SE IL SERVIZIO RIFIUTA` è stato rifatto risolvendo
 [la 26](https://github.com/matteobadini/autostrade/issues/26): enumerava tre rifiuti su cinque, e il
@@ -46,9 +46,10 @@ parametri diversi sarebbe un altro viaggio e non quello chiesto.
 VIENE DA CIÒ CHE HAI PASSATO — `casello_non_risolto` (il nome non è un casello,
 o ne indica più di uno), `intervallo_non_valido` (una delle due date non è un
 ISO-8601 valido). Qui, e solo qui, un secondo tentativo è lecito, cambiando il
-solo valore rifiutato: quello che l'utente ha confermato, o il candidato che il
-messaggio nomina esatto. Mai per somiglianza, mai scegliendo un casello al posto
-dell'utente, mai cambiando il viaggio: senza un valore così, chiedi all'utente.
+solo valore rifiutato — ma solo se l'utente l'ha confermato, o se il messaggio
+stesso dice di richiamare col nome esatto. Se il messaggio dice invece di
+chiedere all'utente, chiedi: mai per somiglianza, mai scegliendo un casello al
+posto suo, mai cambiando il viaggio.
 
 COME COMPORRE LA RISPOSTA. Rispondi in italiano.
 Verdetto in testa, dettaglio sotto, orizzonte in fondo: chi legge solo la prima
@@ -166,14 +167,21 @@ che il modello deve capire **prima** di chiamare, per scegliere il parametro.
   nome esatto. Il divieto resta **verbatim** dov'è motivato, sui tre rifiuti su cui ritentare non
   aiuta; per gli altri due il richiamo è autorizzato ma circoscritto a un valore **confermato
   dall'utente o nominato come candidato esatto**, con «mai per somiglianza» esplicito, perché
-  l'autorizzazione non diventi licenza di scegliere il casello al posto dell'utente. Il discriminante
-  non è ricopiato a mano: è la riga «Riprovare non aiuta» che `prosaRifiuto` mette sui rifiuti della
-  prima famiglia, esposta come `FAMIGLIA_RIFIUTO` (`satisfies Record<Rifiuto["codice"], …>`, quindi
-  un rifiuto nuovo non compila senza scegliere la famiglia) e verificata da `test/descrizione.test.ts`
-  contro entrambe le superfici. I codici compaiono ora **letterali** nella descrizione: sono la stessa
-  stringa che apre il messaggio d'errore fra parentesi quadre ([11](https://github.com/matteobadini/autostrade/issues/11)),
-  quindi il modello che legge il rifiuto ritrova nella descrizione l'istruzione che gli spetta senza
-  doverla dedurre dalla parafrasi.
+  l'autorizzazione non diventi licenza di scegliere il casello al posto dell'utente. Il testo rimanda
+  al messaggio d'errore invece di riassumerlo — «se il messaggio stesso dice di richiamare col nome
+  esatto» — perché `prosaRifiuto` ha due rami su casello non risolto: sul nome **sconosciuto** dice di
+  richiamare, sul nome **ambiguo** elenca candidati e dice di chiedere. Autorizzare «il candidato che
+  il messaggio nomina» in blocco avrebbe rimesso in mano al modello proprio la scelta ambigua.
+  Il discriminante fra le due famiglie è la riga «Riprovare non aiuta» che `prosaRifiuto` mette sui
+  rifiuti della prima, e vive come `FAMIGLIA_RIFIUTO`. È una **trascrizione dichiarata, non una
+  derivazione**: il modello ha bisogno della famiglia *prima* che un rifiuto esista, quindi la tabella
+  ricopia il criterio — e due presidi la tengono onesta, il `satisfies Record<Rifiuto["codice"], …>`
+  (un rifiuto nuovo non compila senza scegliere la famiglia) e `test/descrizione.test.ts`, che
+  confronta ogni voce con la prosa vera. I codici compaiono ora **letterali** nella descrizione: sono
+  la stessa stringa che apre il messaggio d'errore fra parentesi quadre
+  ([11](https://github.com/matteobadini/autostrade/issues/11)), quindi il modello che legge il rifiuto
+  ritrova nella descrizione l'istruzione che gli spetta senza doverla dedurre dalla parafrasi. Anche
+  quella citazione è verificata contro il messaggio vero, non contro sé stessa.
 - **Il divieto di avverbi porta gli esempi** («sembra», «direi», «dovrebbe»): un divieto astratto su
   una categoria grammaticale è più facile da aggirare in buona fede di tre parole vietate per nome.
 - **Il divieto di avverbi è legato al solo caso vuoto**, dove il
@@ -187,8 +195,8 @@ che il modello deve capire **prima** di chiamare, per scegliere il parametro.
 
 ## 6. La lunghezza: verificata contro i tetti reali
 
-**3 111 caratteri, ~480 parole** (2 428 alla stesura del [17](https://github.com/matteobadini/autostrade/issues/17);
-+683 con le due famiglie di rifiuto della [26](https://github.com/matteobadini/autostrade/issues/26)).
+**3 139 caratteri, ~490 parole** (2 428 alla stesura del [17](https://github.com/matteobadini/autostrade/issues/17);
++711 con le due famiglie di rifiuto della [26](https://github.com/matteobadini/autostrade/issues/26)).
 L'unico tetto **duro documentato** su una `description` è
 **10 004 caratteri**, oltre cui il client tronca con un warning — ed è specifico di Amazon Q CLI /
 AWS RTS, non del protocollo
