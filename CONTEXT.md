@@ -75,6 +75,8 @@ Un punto della rete: caselli veri, barriere e **allacciamenti** (che nella direc
 
 **La risoluzione nome→codice è per uguaglianza esatta sul nome normalizzato.** Gli omonimi esatti sono pochi (5 su 635), ma **42 coppie di nomi sono in relazione di prefisso** ("Cesena" ⊂ "Cesena Nord", "Aosta" ⊂ "Aosta Est"): un match per prefisso o fuzzy sbaglia in silenzio proprio sul caso dell'utente.
 
+**L'uguaglianza esatta ha però il punto cieco simmetrico: un nome nudo che *esiste*.** Sulla tabella attuale (683 caselli, 676 nomi distinti, 7 duplicati) **28 caselli hanno un nome che risolve e che è al tempo stesso prefisso del nome di altri caselli** — `Genova` (A07) accanto a Genova Ovest, Pegli, Pra', Est, Nervi, Bolzaneto, Aeroporto su tre autostrade; `Cesena` (A14 km 99.7) accanto a `Cesena Nord` (km 93.6), che è la destinazione abituale del servizio. Per questi il nome nudo non rifiuta: **sceglie un punto in silenzio**, e il segno dell'errore dipende dalla direzione di marcia — Bologna → "Cesena" contiene Cesena Nord e sovra-riporta, Ancona → "Cesena" lo esclude e **sotto-riporta**. Aperto in [Un nome nudo che risolve sceglie in silenzio](https://github.com/matteobadini/autostrade/issues/29): finché non è deciso, i 28 nomi sono un rischio noto e non una garanzia.
+
 > **Da evitare: "stazione"** — ambiguo tra casello e area di servizio.
 
 ### Gruppo
@@ -82,6 +84,8 @@ Un punto della rete: caselli veri, barriere e **allacciamenti** (che nella direc
 Un alias che denota un **insieme** di caselli, e non esiste nella fonte: è nostro. `"Bologna"` denota le uscite abituali dell'utente (Borgo Panigale, San Lazzaro, Arcoveggio).
 
 Una **tratta** verso un gruppo è l'**unione** dei percorsi verso i suoi membri. Serve al caso reale in cui non si sa ancora dove si uscirà: il servizio dice *quale* delle uscite è chiusa.
+
+**Un gruppo non è un alias di città, e una città non è un gruppo.** Le due cose hanno la stessa forma — un nome che denota più caselli — ma bisogni opposti: un gruppo esiste perché l'utente *non sa ancora* dove uscirà, mentre chi va a Milano lo sa e semplicemente non l'ha detto. Su una città l'unione non è prudenza ma rumore: "Milano" sono 7 caselli su cinque strade (A01, A04, A07, A08, `SC1`), cioè il sovra-riporto che [ADR-0001](docs/adr/0001-sovra-riportare-e-accettabile-sotto-riportare-no.md) vieta per nome. **Una città nuda non è un estremo di tratta: è un input sotto-specificato, e risolve in una domanda** — vedi [ADR-0011](docs/adr/0011-una-citta-non-e-un-estremo.md). Il criterio per aggiungere un gruppo resta quindi ristretto: *uscite abituali di questo utente*, non *toponimo con più caselli*. Chiuso in [«Milano» non è un gruppo](https://github.com/matteobadini/autostrade/issues/27).
 
 ### Ramo
 
