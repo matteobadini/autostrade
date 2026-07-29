@@ -3,10 +3,10 @@
 	"files": {
 		"includes": [
 			"**",
-			"!.scratch",
 			"!.agents",
 			"!.claude",
 			"!docs",
+			"!dati",
 			"!**/*.generated.ts",
 			"!worker-configuration.d.ts",
 			"!.wrangler",

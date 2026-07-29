@@ -36,4 +36,4 @@ mano il meta — respinto dallo stesso argomento con cui è stato respinto l'han
 - **Tre trigger di riapertura, tutti osservazioni e non date**: `ext-apps` pubblica una **2.x** (il trigger
   vero); la v1 riceve un **EOL datato** o supera il pavimento senza rilasci; un **CVE senza backport**.
 
-Misure: [Restare su SDK v1 o migrare a v2](../../.scratch/chiusure-a14/issues/22-sdk-v2.md).
+Misure: [Restare su SDK v1 o migrare a v2](https://github.com/matteobadini/autostrade/issues/22).

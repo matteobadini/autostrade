@@ -36,5 +36,5 @@ peggiore è «servizio muto per un giorno, si ripara da sé».
 - **Da qui non si rinomina più.** Il nome è registrato nel connettore Claude.
 - Trigger di escalation: **un Error 1027 osservato**, non prima.
 
-Misure: [Come proteggiamo l'endpoint pubblico](../../.scratch/chiusure-a14/issues/09-superficie-pubblica-e-auth.md),
-[Verifica sull'account Cloudflare reale](../../.scratch/chiusure-a14/issues/19-verifica-account-reale.md).
+Misure: [Come proteggiamo l'endpoint pubblico](https://github.com/matteobadini/autostrade/issues/9),
+[Verifica sull'account Cloudflare reale](https://github.com/matteobadini/autostrade/issues/19).

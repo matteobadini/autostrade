@@ -36,5 +36,5 @@ fra loro» è la stessa richiesta. Infine sposta l'aritmetica dove è **testabil
 - Il senso di marcia **non è un parametro**: si deriva dall'ordine della coppia di caselli, ed è **per
   segmento, non per tratta**.
 
-Derivazione: [Che forma ha la risposta](../../.scratch/chiusure-a14/issues/08-forma-della-risposta.md),
-[Come rappresentiamo una chiusura programmata](../../.scratch/chiusure-a14/issues/04-modello-della-chiusura-programmata.md).
+Derivazione: [Che forma ha la risposta](https://github.com/matteobadini/autostrade/issues/8),
+[Come rappresentiamo una chiusura programmata](https://github.com/matteobadini/autostrade/issues/4).

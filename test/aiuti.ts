@@ -1,4 +1,4 @@
-// Fixture condivise: gli snapshot reali di assets/campioni/, mai dati
+// Fixture condivise: gli snapshot reali di dati/campioni/, mai dati
 // inventati a mano dove un campione esiste — `fonte_testo` deve restare
 // verbatim dalla fonte.
 
@@ -7,7 +7,7 @@ import type { Lettore, Lettura } from "../src/core/tipi.js";
 
 // Percorso relativo alla radice del repo: vitest gira da lì.
 export const CORPO_PREVISIONI = readFileSync(
-	".scratch/chiusure-a14/assets/campioni/previsioni-2026-07-28.json",
+	"dati/campioni/previsioni-2026-07-28.json",
 	"utf8",
 );
 

@@ -26,4 +26,4 @@ domanda giusta non è «si può ammorbidire?» ma «l'asimmetria è cambiata?».
   esiste testo della fonte da citare — vedi
   [ADR-0004](0004-aritmetica-in-core-prosa-al-modello.md).
 
-Misura e derivazione: [Come rappresentiamo una chiusura programmata](../../.scratch/chiusure-a14/issues/04-modello-della-chiusura-programmata.md).
+Misura e derivazione: [Come rappresentiamo una chiusura programmata](https://github.com/matteobadini/autostrade/issues/4).

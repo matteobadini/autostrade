@@ -38,4 +38,4 @@ campo dentro il risultato con la stessa facilità. Con l'errore MCP i tre casi �
   ore di campione**, adottate «per partire» — da cui l'obbligo di **registrare i tre valori osservati a
   ogni invocazione**.
 
-Misure: [Come il servizio si accorge che la fonte è rotta](../../.scratch/chiusure-a14/issues/11-fallimento-silenzioso.md).
+Misure: [Come il servizio si accorge che la fonte è rotta](https://github.com/matteobadini/autostrade/issues/11).

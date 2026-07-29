@@ -36,5 +36,5 @@ un'adiacenza ignota, che il servizio sa già dichiarare.
   orienta `kmrel` con `c_dir`. E i toponimi si leggono da **`t_des_ram`**, non da `t_des_str`, che su una
   diramazione nomina l'autostrada madre e dà la risposta **invertita**.
 
-Misure: [Cosa risponde il tool su una tratta che non sa collegare](../../.scratch/chiusure-a14/issues/14-tratte-non-collegabili.md),
-[Costruire il grafo di adiacenza](../../.scratch/chiusure-a14/issues/16-costruire-grafo-adiacenza.md).
+Misure: [Cosa risponde il tool su una tratta che non sa collegare](https://github.com/matteobadini/autostrade/issues/14),
+[Costruire il grafo di adiacenza](https://github.com/matteobadini/autostrade/issues/16).

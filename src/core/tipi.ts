@@ -3,7 +3,7 @@
 // (noRestrictedImports su src/core/**, ADR-0002).
 
 /** Il solo seam iniettato del progetto (ADR-0010): in produzione è il `fetch`
- *  vero scelto dal guscio, nei test una fixture da `assets/campioni/`. */
+ *  vero scelto dal guscio, nei test una fixture da `dati/campioni/`. */
 export type Lettura = {
 	status: number;
 	lastModified: string | null;

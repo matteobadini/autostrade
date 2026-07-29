@@ -28,5 +28,5 @@ imminenti** (6 su 32 su A14/A13) — cioè fa **sotto-riportare**, che
   periodo di caricamento*, senza scappatoie. Inseguire la fonte a 60 s **starebbe** nel free tier, ed è
   stato scartato perché uno snapshot a 60 s è **più stantio dell'on-demand, non più fresco**.
 
-Misure: [Quando leggiamo la fonte](../../.scratch/chiusure-a14/issues/07-freschezza-dei-dati.md),
-[`assets/freschezza-dei-dati.md`](../../.scratch/chiusure-a14/assets/freschezza-dei-dati.md).
+Misure: [Quando leggiamo la fonte](https://github.com/matteobadini/autostrade/issues/7),
+[`docs/ricerca/freschezza-dei-dati.md`](../ricerca/freschezza-dei-dati.md).

@@ -4,7 +4,7 @@ dist/
 dev.log
 .DS_Store
 
-# ANCORATA di proposito (ticket 21 §4): la forma nuda `*.generated.ts` farebbe
-# saltare a `git add` anche i `card.generated.ts` del record congelato in .scratch/.
+# ANCORATA di proposito (issue #21 §4): la forma nuda `*.generated.ts` ignorerebbe
+# anche i build artifact di qualsiasi altra cartella, dentro e fuori src/.
 /src/**/*.generated.ts
 /worker-configuration.d.ts

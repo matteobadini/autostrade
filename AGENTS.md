@@ -4,11 +4,11 @@
 
 ### Issue tracker
 
-Issues and PRDs live as local markdown under `.scratch/<feature-slug>/`. No remote tracker; PRs are not a triage surface. See `docs/agents/issue-tracker.md`.
+Issues and PRDs live in GitHub Issues on `matteobadini/autostrade`, driven with `gh`. PRs are not a triage surface. Parent/child is sub-issues, blocking is native dependencies. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
-Canonical vocabulary, unmodified — recorded as a `Status:` line in each issue file. See `docs/agents/triage-labels.md`.
+Canonical vocabulary, unmodified — real GitHub labels. See `docs/agents/triage-labels.md`.
 
 ### Domain docs
 

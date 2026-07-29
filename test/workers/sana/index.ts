@@ -6,7 +6,7 @@
 // (ADR-0010). Serve ai test di protocollo e, deployato con nome
 // sacrificabile, al giro 2 del collaudo.
 
-import previsioni from "../../../.scratch/chiusure-a14/assets/campioni/previsioni-2026-07-28.json";
+import previsioni from "../../../dati/campioni/previsioni-2026-07-28.json";
 import type { Lettore } from "../../../src/core/tipi.js";
 import { gestisci } from "../../../src/guscio.js";
 

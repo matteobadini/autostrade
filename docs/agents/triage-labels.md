@@ -1,8 +1,7 @@
 # Triage Labels
 
-The skills speak in terms of five canonical triage roles. This file maps those roles to the actual label strings used in this repo's issue tracker.
-
-This repo tracks issues as local markdown, so a "label" is the value of the `Status:` line near the top of the issue file — not a tracker-side label object.
+The skills speak in terms of five canonical triage roles. This file maps those roles to the actual
+labels in this repo's tracker — real GitHub labels, applied with `gh issue edit <n> --add-label`.
 
 | Label in mattpocock/skills | Label in our tracker | Meaning                                  |
 | -------------------------- | -------------------- | ---------------------------------------- |
@@ -12,6 +11,11 @@ This repo tracks issues as local markdown, so a "label" is the value of the `Sta
 | `ready-for-human`          | `ready-for-human`    | Requires human implementation            |
 | `wontfix`                  | `wontfix`            | Will not be actioned                     |
 
-When a skill mentions a role (e.g. "apply the AFK-ready triage label"), use the corresponding label string from this table.
+When a skill mentions a role (e.g. "apply the AFK-ready triage label"), use the corresponding label
+string from this table.
 
-Edit the right-hand column to match whatever vocabulary you actually use.
+Two label families are **not** triage state and must not be confused with it:
+
+- `type:research` / `type:grilling` / `type:prototype` / `type:task` — the kind of work a wayfinder
+  ticket is (see `issue-tracker.md`).
+- `wayfinder:map`, `prd`, `charting` — the role an issue plays in an effort.

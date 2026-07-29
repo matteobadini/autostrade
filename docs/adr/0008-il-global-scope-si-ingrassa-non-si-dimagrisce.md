@@ -49,5 +49,5 @@ Separazione netta e riprodotta.
   `preloadSchemas()`, che fa questo per contratto e il cui doc comment descrive parola per parola la stessa
   scoperta. Restiamo pagando **queste cinque righe fragili**, difese dal commento.
 
-Misure: [Deploy di prova e misura dello startup](../../.scratch/chiusure-a14/issues/18-deploy-di-prova.md),
-[Verifica sull'account Cloudflare reale](../../.scratch/chiusure-a14/issues/19-verifica-account-reale.md).
+Misure: [Deploy di prova e misura dello startup](https://github.com/matteobadini/autostrade/issues/18),
+[Verifica sull'account Cloudflare reale](https://github.com/matteobadini/autostrade/issues/19).

@@ -30,5 +30,5 @@ Il `noRestrictedImports` **non è rumore di lint: è l'architettura**. Chi lo ri
 import non sta sistemando la configurazione, sta cancellando l'unica cosa che rende `core/` portabile —
 e con essa il ponte verso qualsiasi canale futuro.
 
-Derivazione: [Quale canale primario](../../.scratch/chiusure-a14/issues/03-canale-primario.md),
-[Quale stack e quali librerie](../../.scratch/chiusure-a14/issues/12-stack-e-framework.md).
+Derivazione: [Quale canale primario](https://github.com/matteobadini/autostrade/issues/3),
+[Quale stack e quali librerie](https://github.com/matteobadini/autostrade/issues/12).

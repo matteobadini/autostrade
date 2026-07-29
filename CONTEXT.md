@@ -6,7 +6,7 @@ Il dominio è in italiano — la fonte dati, i nomi dei luoghi e la lingua della
 
 ## Glossario
 
-Fissato risolvendo [Come rappresentiamo una chiusura programmata](.scratch/chiusure-a14/issues/04-modello-della-chiusura-programmata.md).
+Fissato risolvendo [Come rappresentiamo una chiusura programmata](https://github.com/matteobadini/autostrade/issues/4).
 
 ### Chiusura
 
@@ -14,7 +14,7 @@ Un provvedimento di chiusura programmata su una strada di Autostrade per l'Itali
 
 Una chiusura ha un **tipo** e si svolge su una o più **notti**.
 
-> **Da evitare: "cantiere"** per indicare una chiusura. In ASPI un *cantiere* è un oggetto diverso e reale — i restringimenti di lunga durata di `cantieri.json` — messo fuori scope da [Cosa pubblica davvero Autostrade](.scratch/chiusure-a14/issues/02-cosa-pubblica-autostrade.md). Usare la stessa parola per due dataset diversi porta a leggere il file sbagliato.
+> **Da evitare: "cantiere"** per indicare una chiusura. In ASPI un *cantiere* è un oggetto diverso e reale — i restringimenti di lunga durata di `cantieri.json` — messo fuori scope da [Cosa pubblica davvero Autostrade](https://github.com/matteobadini/autostrade/issues/2). Usare la stessa parola per due dataset diversi porta a leggere il file sbagliato.
 >
 > **Da evitare: "evento"** — è il lessico del feed, non il nostro.
 
@@ -46,7 +46,7 @@ La natura della chiusura, da `t_des_fra_it`, che il feed fornisce già come tass
 
 Il tipo decide la **rilevanza**, non solo la presentazione: un'`entrata` conta solo se è il proprio `da`, un'`uscita` solo se è il proprio `a` — **e in entrambi i casi solo se il `senso` è compatibile**.
 
-Il casello giusto non basta: **il 58% delle entrate e il 74% delle uscite sono direzionali** (`c_dir ≠ B`), quindi metà di esse riguarda il verso opposto a quello di marcia. Ignorare `c_dir` su entrata e uscita produce l'affermazione «la tua uscita è chiusa» su una notte in cui la tratta è libera — non un sovra-riporto benigno ma un falso allarme che rimpiazza la buona notizia. Il filtro è sicuro (`c_dir` direzionale non nasconde mai una chiusura bidirezionale: 0 incoerenze su 279 casi). Misurato lavorando a [Che forma ha la risposta](.scratch/chiusure-a14/issues/08-forma-della-risposta.md), come correzione al [04](.scratch/chiusure-a14/issues/04-modello-della-chiusura-programmata.md) §4.
+Il casello giusto non basta: **il 58% delle entrate e il 74% delle uscite sono direzionali** (`c_dir ≠ B`), quindi metà di esse riguarda il verso opposto a quello di marcia. Ignorare `c_dir` su entrata e uscita produce l'affermazione «la tua uscita è chiusa» su una notte in cui la tratta è libera — non un sovra-riporto benigno ma un falso allarme che rimpiazza la buona notizia. Il filtro è sicuro (`c_dir` direzionale non nasconde mai una chiusura bidirezionale: 0 incoerenze su 279 casi). Misurato lavorando a [Che forma ha la risposta](https://github.com/matteobadini/autostrade/issues/8), come correzione al [04](https://github.com/matteobadini/autostrade/issues/4) §4.
 
 ### Estensione
 
@@ -99,9 +99,9 @@ Una tripla `(ramo, km_da, km_a)`: un pezzo di **tratta** su un solo ramo. Nostro
 
 La relazione fra due **rami** che si innestano l'uno nell'altro in un **casello** di tipo allacciamento, con un km su ciascun ramo (`296`: A13 km 0.0 ↔ A14 km 14.4). Serve a risolvere una **tratta** multi-ramo in **segmenti**.
 
-**È un dato pubblicato.** `viabilita.autostrade.it/json/kpi/tdp_YYYY_M.json` (attenzione: `YYYY_M`, **senza zero di padding**) elenca gli **archi elementari** della rete con la progressiva di entrambi gli estremi: 472 nodi posizionati, 59 rami, **71 nodi su ≥2 rami**. Il nodo `296` ne esce come `A13 km 0.0 ↔ A14 km 14.4`, cioè la chilometratura ufficiale, non una stima. Il file è **statico** ⇒ si versiona nel repo, nessuna lettura a runtime. Fissato risolvendo [Cosa risponde il tool su una tratta che non sa collegare](.scratch/chiusure-a14/issues/14-tratte-non-collegabili.md).
+**È un dato pubblicato.** `viabilita.autostrade.it/json/kpi/tdp_YYYY_M.json` (attenzione: `YYYY_M`, **senza zero di padding**) elenca gli **archi elementari** della rete con la progressiva di entrambi gli estremi: 472 nodi posizionati, 59 rami, **71 nodi su ≥2 rami**. Il nodo `296` ne esce come `A13 km 0.0 ↔ A14 km 14.4`, cioè la chilometratura ufficiale, non una stima. Il file è **statico** ⇒ si versiona nel repo, nessuna lettura a runtime. Fissato risolvendo [Cosa risponde il tool su una tratta che non sa collegare](https://github.com/matteobadini/autostrade/issues/14).
 
-**Il grafo è costruito, e la copertura è un numero scritto nell'asset**: `adiacenza.archi` in [`tabella-caselli.json`](.scratch/chiusure-a14/assets/tabella-caselli.json) porta **77 archi** da tre fonti — `kpi_tdp` (70, con il km ufficiale), `feed` (5 che `kpi/tdp` non ha) e `osm` (2) — e `copertura` registra **75,4%** delle coppie ordinate, da 11,2%. Il grafo resta in **13 componenti**: una da **422 caselli e 41 rami**, più 12 isole per 65 caselli. Fissato risolvendo [Costruire il grafo di adiacenza fra rami](.scratch/chiusure-a14/issues/16-costruire-grafo-adiacenza.md).
+**Il grafo è costruito, e la copertura è un numero scritto nell'asset**: `adiacenza.archi` in [`tabella-caselli.json`](src/core/dati/tabella-caselli.json) porta **77 archi** da tre fonti — `kpi_tdp` (70, con il km ufficiale), `feed` (5 che `kpi/tdp` non ha) e `osm` (2) — e `copertura` registra **75,4%** delle coppie ordinate, da 11,2%. Il grafo resta in **13 componenti**: una da **422 caselli e 41 rami**, più 12 isole per 65 caselli. Fissato risolvendo [Costruire il grafo di adiacenza fra rami](https://github.com/matteobadini/autostrade/issues/16).
 
 Gli archi che `kpi/tdp` non copre si chiudono da OpenStreetMap **chiedendogli solo dove sta l'innesto e mai il km**, che si ancora ai `n_prg_km` ufficiali — con un **cancello di validazione** obbligatorio: se le ancore divergono oltre soglia l'arco si scarta, perché un arco sbagliato produce **sotto-riporto**. Misurato: le dispersioni accettate stanno fra **0,42 e 0,90 km** e nessuna cade fra 0,9 e la soglia di 2,0, quindi la soglia non è un parametro delicato; il cancello ha respinto l'innesto di Milano a **2,83 km** — l'arco che da solo valeva 34 punti di copertura — perché lì A4 corre accanto ai propri rami di tangenziale, tutti `ref=A4` in OSM.
 
@@ -123,7 +123,7 @@ La direzione di marcia: `crescente` · `decrescente` · `entrambi`, da `c_dir` (
 
 **`c_dir = P` significa km crescenti** sul ramo. Verificato sui 42 rami con ≥3 caselli, zero controesempi: il km cresce dal primo al secondo toponimo del nome del ramo (A14 BOLOGNA-TARANTO ⇒ km 0 a Bologna).
 
-**I toponimi vanno letti da `t_des_ram`, non da `t_des_str`.** Correzione al [13](.scratch/chiusure-a14/issues/13-tabella-caselli.md) misurata riverificando le sue garanzie nel [16](.scratch/chiusure-a14/issues/16-costruire-grafo-adiacenza.md): su una **diramazione** `t_des_str` nomina l'autostrada madre e non il ramo — per `A01/D19` vale `"A1 MILANO-NAPOLI"`, che non dice nulla di quel ramo e dà la risposta **invertita** (il km cresce da San Cesareo 5.0 a Torrenova 15.9). Il nome del ramo sta in `t_des_ram` (`"D19 DIRAMAZIONE ROMA SUD"`, `"D11 DIRAMAZIONE LUCCA-VIAREGGIO"`). Con `t_des_ram` la regola è confermata su 21 rami e smentita su nessuno; sui restanti 21 il toponimo non corrisponde a nessun casello e la regola non è decidibile dai nomi — in quel caso il verso si legge dai km dei caselli, che ci sono sempre.
+**I toponimi vanno letti da `t_des_ram`, non da `t_des_str`.** Correzione al [13](https://github.com/matteobadini/autostrade/issues/13) misurata riverificando le sue garanzie nel [16](https://github.com/matteobadini/autostrade/issues/16): su una **diramazione** `t_des_str` nomina l'autostrada madre e non il ramo — per `A01/D19` vale `"A1 MILANO-NAPOLI"`, che non dice nulla di quel ramo e dà la risposta **invertita** (il km cresce da San Cesareo 5.0 a Torrenova 15.9). Il nome del ramo sta in `t_des_ram` (`"D19 DIRAMAZIONE ROMA SUD"`, `"D11 DIRAMAZIONE LUCCA-VIAREGGIO"`). Con `t_des_ram` la regola è confermata su 21 rami e smentita su nessuno; sui restanti 21 il toponimo non corrisponde a nessun casello e la regola non è decidibile dai nomi — in quel caso il verso si legge dai km dei caselli, che ci sono sempre.
 
 I valori sono agganciati al **km del ramo**, non a una città, perché `P` significa una geografia diversa su ogni strada — e un termine geografico si romperebbe in silenzio appena la tratta esce dall'A14.
 
@@ -131,7 +131,7 @@ I valori sono agganciati al **km del ramo**, non a una città, perché `P` signi
 
 ### Perimetro
 
-L'insieme delle strade su cui il servizio vede le chiusure: **quelle presenti in `previsioni.json`** — 21 nello snapshot. Fissato risolvendo [Quanta rete copriamo](.scratch/chiusure-a14/issues/05-copertura-geografica.md).
+L'insieme delle strade su cui il servizio vede le chiusure: **quelle presenti in `previsioni.json`** — 21 nello snapshot. Fissato risolvendo [Quanta rete copriamo](https://github.com/matteobadini/autostrade/issues/5).
 
 **Si determina dal feed, non dal flag `aspi` di `caselli.json`**: i due non coincidono (`A05`, `S16`, `SS9` compaiono negli eventi senza essere marcate `S`; `SP3` è marcata `S` ma non compare). Leggerlo dal feed evita una lista cablata che invecchia.
 
@@ -143,7 +143,7 @@ Il servizio **risponde comunque** sul tratto che vede, e dichiara dove smette di
 
 ### Sentinella
 
-Un predicato puro su una **lettura** della fonte che decide se quella lettura è **credibile**, indipendentemente da cosa contenga sulla tratta chiesta. Sono tre, in OR, con le soglie fissate risolvendo [Come il servizio si accorge che la fonte è rotta](.scratch/chiusure-a14/issues/11-fallimento-silenzioso.md): età di `last-modified` **> 15 min**, conteggio eventi di rete **< 20**, massimo `d_agg` **> 7 giorni**.
+Un predicato puro su una **lettura** della fonte che decide se quella lettura è **credibile**, indipendentemente da cosa contenga sulla tratta chiesta. Sono tre, in OR, con le soglie fissate risolvendo [Come il servizio si accorge che la fonte è rotta](https://github.com/matteobadini/autostrade/issues/11): età di `last-modified` **> 15 min**, conteggio eventi di rete **< 20**, massimo `d_agg` **> 7 giorni**.
 
 Una sentinella **non disponibile** (il caso di `d_agg`, campo dedotto e non documentato) non è una sentinella **violata**.
 
@@ -155,7 +155,7 @@ Distinta da due vicini con cui è facile confonderla: «**nessuna chiusura sulla
 
 ### Adiacenza ignota
 
-Lo stato di una **tratta** i cui due caselli sono entrambi noti ma che non si risolve in **segmenti**, perché fra i loro **rami** non esiste un cammino nell'**adiacenza**. Fissato risolvendo [Cosa risponde il tool su una tratta che non sa collegare](.scratch/chiusure-a14/issues/14-tratte-non-collegabili.md).
+Lo stato di una **tratta** i cui due caselli sono entrambi noti ma che non si risolve in **segmenti**, perché fra i loro **rami** non esiste un cammino nell'**adiacenza**. Fissato risolvendo [Cosa risponde il tool su una tratta che non sa collegare](https://github.com/matteobadini/autostrade/issues/14).
 
 Come la **lettura non credibile**, produce un **errore MCP senza payload** — con codice proprio, e con i due caselli, i loro `(ramo, km)` e i due rami non collegabili nel messaggio.
 

@@ -33,5 +33,5 @@ resto in un colpo: le tre soglie si testano *solo* fabbricando un `last-modified
 - Caduta e non torna: una convenzione nuova sui nomi dei test. **Nessuna convenzione nuova prima di aver
   verificato che quella che abbiamo ha un problema.**
 
-Derivazione: [Cosa un agente AFK deve dimostrare](../../.scratch/chiusure-a14/issues/20-verifica-della-spec.md),
-registro del collaudo in [`assets/collaudo.md`](../../.scratch/chiusure-a14/assets/collaudo.md).
+Derivazione: [Cosa un agente AFK deve dimostrare](https://github.com/matteobadini/autostrade/issues/20),
+registro del collaudo in [`docs/ricerca/collaudo.md`](../ricerca/collaudo.md).
