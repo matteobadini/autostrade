@@ -10,7 +10,9 @@ import {
 } from "@modelcontextprotocol/ext-apps/server";
 import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
+import type { CallToolResult } from "@modelcontextprotocol/sdk/types.js";
 import { TABELLA } from "./core/dati/tabella.js";
+import type { Esito } from "./core/servizio.js";
 import { rispondi } from "./core/servizio.js";
 import type { Lettore } from "./core/tipi.js";
 import { prosaRifiuto } from "./mcp/errori.js";
@@ -20,6 +22,25 @@ import { DESCRIZIONE_TOOL, ISTRUZIONI_SERVER } from "./mcp/testo.js";
 import { CARD_HTML } from "./ui/card.generated.js";
 
 const URI_CARD = "ui://a14/card.html";
+
+/** L'esito di core/ diventa la busta del tool, ed è l'unico posto dove la
+ *  forma della busta si decide.
+ *
+ *  Il rifiuto è un **risultato** con `isError: true`, non un'eccezione: la
+ *  busta è quella che l'SDK costruirebbe comunque da un `throw`, ma
+ *  costruirla qui la rende osservabile a un test e toglie di mezzo la
+ *  dipendenza da come l'SDK impacchetta gli errori. Nessun payload accanto
+ *  al dubbio (ADR-0005): mai `occorrenze: []` con un campo di stato.
+ *
+ *  Il risultato non porta `_meta`: l'URI della card sta sulla definizione
+ *  del tool, e per il protocollo un `_meta` sul risultato è passthrough
+ *  opaco verso la view — non un'associazione. Vedi il commento sotto. */
+export function bustaDelTool(esito: Esito): CallToolResult {
+	const testo = (t: string) => [{ type: "text" as const, text: t }];
+	return esito.tipo === "rifiuto"
+		? { isError: true, content: testo(prosaRifiuto(esito.rifiuto)) }
+		: { content: testo(JSON.stringify(esito.involucro)) };
+}
 
 export function creaServer(lettore: Lettore): McpServer {
 	const server = new McpServer(
@@ -42,6 +63,22 @@ export function creaServer(lettore: Lettore): McpServer {
 		}),
 	);
 
+	// L'URI della card sta sulla DEFINIZIONE del tool, e ci resta: nel
+	// protocollo MCP Apps l'associazione tool→app vive in `tools/list`, **per
+	// tool e non per risultato** — ci sono finite le forme «risorsa nel
+	// risultato» e «resource link nel risultato», scartate nella spec per il
+	// prefetch. `registerAppTool` normalizza solo `_meta.ui.resourceUri` ↔
+	// `_meta["ui/resourceUri"]` sulla definizione, e l'host decide se aprire
+	// la view PRIMA che il risultato esista.
+	//
+	// Conseguenza NON risolvibile da qui, ed è la 25: su un rifiuto Claude
+	// tenta la card, non ha nulla da mostrare e ripiega su «Failed to load the
+	// MCP app» — un errore dell'host al posto di un errore del tool. Non
+	// esiste un modo per dire «per questo risultato non aprire l'app»
+	// (ext-apps#694, ext-apps#191); le vie d'uscita note sono tutte vietate
+	// qui: sdoppiare il tool, o `isError: false` con lo stato nel payload
+	// (ADR-0005). Se ext-apps#191 introduce l'override per risultato, il posto
+	// dove metterlo è `bustaDelTool`.
 	registerAppTool(
 		server,
 		"chiusure_sul_percorso",
@@ -62,18 +99,7 @@ export function creaServer(lettore: Lettore): McpServer {
 			// Le soglie sono congetture: i tre valori osservati si registrano a
 			// ogni invocazione, e dopo una stagione si correggono con dati.
 			console.log(JSON.stringify({ sentinelle: risposta.sentinelle }));
-			if (risposta.esito.tipo === "rifiuto")
-				// Errore MCP senza payload (ADR-0005): mai `occorrenze: []` con
-				// un campo di stato accanto.
-				throw new Error(prosaRifiuto(risposta.esito.rifiuto));
-			return {
-				content: [
-					{
-						type: "text" as const,
-						text: JSON.stringify(risposta.esito.involucro),
-					},
-				],
-			};
+			return bustaDelTool(risposta.esito);
 		},
 	);
 
